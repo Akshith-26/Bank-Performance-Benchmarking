@@ -1,281 +1,284 @@
 bank_name,state,peer_group,assets_bn,roa,noncurrent_loans_pct,peer_noncurrent_loans,leverage_ratio,flags,reasons
-Bank of China,NY,2: $10-100B Regional,48.52,0.0,1.6263166589442541,0.657,0.0,2,Noncurrent loans >2x peers; Leverage ratio <5%
-Banc of California,CA,2: $10-100B Regional,34.9,-0.8762443067035598,2.3372626071215348,0.657,9.64176103980913,2,Noncurrent loans >2x peers; Negative ROA
-Bank Hapoalim B.M.,NY,2: $10-100B Regional,11.04,0.0,1.922606514729672,0.657,0.0,2,Noncurrent loans >2x peers; Leverage ratio <5%
-Coastal Community Bank,WA,1: $1-10B Community/Regional,5.45,-1.1026287957085543,2.269706874804801,0.509,9.12532638361537,2,Noncurrent loans >2x peers; Negative ROA
-The Bank of East Asia Ltd.,NY,1: $1-10B Community/Regional,3.66,0.0,2.5174581233961746,0.509,0.0,2,Noncurrent loans >2x peers; Leverage ratio <5%
-CERT 58339,,1: $1-10B Community/Regional,3.46,0.0,10.718371216688242,0.509,0.0,2,Noncurrent loans >2x peers; Leverage ratio <5%
-BCB Community Bank,NJ,1: $1-10B Community/Regional,3.12,-0.498777062877324,2.847668191525497,0.509,10.382276241165368,2,Noncurrent loans >2x peers; Negative ROA
-Lincoln Savings Bank,IA,1: $1-10B Community/Regional,1.71,-1.022465671273968,4.324758991824347,0.509,9.12157963061852,2,Noncurrent loans >2x peers; Negative ROA
-SouthPoint Bank,AL,1: $1-10B Community/Regional,1.36,-1.7060899210069789,3.5367057296680033,0.509,6.8595986130692,2,Noncurrent loans >2x peers; Negative ROA
-Evolve Bank & Trust,AR,1: $1-10B Community/Regional,1.19,-0.14089615383362417,1.8836366222791237,0.509,12.877289333712923,2,Noncurrent loans >2x peers; Negative ROA
-BayFirst National Bank,FL,1: $1-10B Community/Regional,1.14,-6.31534144545297,2.132470671335031,0.509,8.608765892467883,2,Noncurrent loans >2x peers; Negative ROA
-Synchrony Bank,UT,3: $100B+ Large,115.22,2.8440589502231237,2.038357163109077,0.855,12.556439098377185,1,Noncurrent loans >2x peers
-"Santander Bank, N.A.",DE,3: $100B+ Large,103.96,0.9991464045885665,1.8387198930877129,0.855,12.48030301510188,1,Noncurrent loans >2x peers
-Western Alliance Bank,AZ,2: $10-100B Regional,98.57,1.162331872328228,2.8208658245497644,0.657,8.079600956307011,1,Noncurrent loans >2x peers
-"Flagstar Bank, National Association",NY,2: $10-100B Regional,87.71,0.1265292124446921,4.966135557842385,0.657,9.704632133115515,1,Noncurrent loans >2x peers
-"STANDARD CHARTERED BANK, PLC",NY,2: $10-100B Regional,69.15,0.0,0.6044866446211032,0.657,0.0,1,Leverage ratio <5%
-CIBC Bank USA,IL,2: $10-100B Regional,66.5,1.5106708337007257,1.3507787820212862,0.657,14.341305469335635,1,Noncurrent loans >2x peers
-Banco Popular de Puerto Rico,PR,2: $10-100B Regional,63.34,1.3780866801282294,2.3992837958818263,0.657,7.529015766159122,1,Noncurrent loans >2x peers
-"BANCO BILBAO VIZCAYA, S.A.",NY,2: $10-100B Regional,58.37,0.0,0.5147046454597094,0.657,0.0,1,Leverage ratio <5%
-"EverBank, National Association",FL,2: $10-100B Regional,46.69,0.9993625971243784,1.4177158537606018,0.657,9.04896446380262,1,Noncurrent loans >2x peers
-Barclays Bank Delaware,DE,2: $10-100B Regional,43.45,2.3962531314671605,1.6737674984783932,0.657,10.756699483466514,1,Noncurrent loans >2x peers
-MidFirst Bank,OK,2: $10-100B Regional,42.83,1.4583192147916293,18.305631468124187,0.657,9.014886472601788,1,Noncurrent loans >2x peers
-"BankUnited, National Association",FL,2: $10-100B Regional,34.86,0.8660629899912622,1.6868234464644238,0.657,9.426590912800034,1,Noncurrent loans >2x peers
-"TD Bank USA, National Association",DE,2: $10-100B Regional,32.13,0.4088878280430988,2.0820748461608827,0.657,11.56116027377854,1,Noncurrent loans >2x peers
-State Bank of India,NY,2: $10-100B Regional,22.51,0.0,0.0,0.657,0.0,1,Leverage ratio <5%
-FirstBank,TN,2: $10-100B Regional,16.76,1.4578591033822186,1.3990095684964,0.657,10.351124827298277,1,Noncurrent loans >2x peers
-First United Bank and Trust Company,OK,2: $10-100B Regional,16.59,0.9161495391609389,1.685396991032503,0.657,9.797463213723294,1,Noncurrent loans >2x peers
-Bank of Baroda,NY,2: $10-100B Regional,16.24,0.0,0.0,0.657,0.0,1,Leverage ratio <5%
-Live Oak Banking Company,NC,2: $10-100B Regional,15.96,0.9589344791893007,4.014526423129667,0.657,7.992319030205462,1,Noncurrent loans >2x peers
-"Sunflower Bank, National Association",TX,2: $10-100B Regional,15.65,0.3353733103468091,1.6296572876474629,0.657,10.27390843388592,1,Noncurrent loans >2x peers
-NexBank,TX,2: $10-100B Regional,14.16,1.0450033843783009,1.4699928525729398,0.657,9.073702557279471,1,Noncurrent loans >2x peers
-Comenity Capital Bank,UT,2: $10-100B Regional,13.86,1.6539667825653803,3.2070719369072562,0.657,12.83663484521197,1,Noncurrent loans >2x peers
-Oriental Bank,PR,2: $10-100B Regional,12.04,1.8033874575982538,1.5921084380579285,0.657,10.574378018540767,1,Noncurrent loans >2x peers
-Stellar Bank,TX,2: $10-100B Regional,10.4,-0.6232469484900768,0.6940285530850758,0.657,10.476974144940773,1,Negative ROA
-Amarillo National Bank,TX,2: $10-100B Regional,10.38,1.7579989376087175,1.5449971471115078,0.657,10.747336260090702,1,Noncurrent loans >2x peers
-"Amerant Bank, National Association",FL,2: $10-100B Regional,10.27,0.89960474556714,2.4919792467607107,0.657,9.881378883905414,1,Noncurrent loans >2x peers
-International Bank of Commerce,TX,2: $10-100B Regional,10.19,2.8170513109652195,2.208804989660241,0.657,19.021815122126576,1,Noncurrent loans >2x peers
-EagleBank,MD,1: $1-10B Community/Regional,9.62,0.523309927281024,2.052053192264262,0.509,11.489764494584815,1,Noncurrent loans >2x peers
-Amalgamated Bank,NY,1: $1-10B Community/Regional,9.41,1.3421397018089187,1.9941575398049884,0.509,9.603545022455815,1,Noncurrent loans >2x peers
-"The Bancorp Bank, National Association",SD,1: $1-10B Community/Regional,9.21,2.9373300978653165,1.3289801932869862,0.509,9.09421973909177,1,Noncurrent loans >2x peers
-Merrick Bank,UT,1: $1-10B Community/Regional,9.13,2.549600832718772,3.5223360765807024,0.509,16.585332106832666,1,Noncurrent loans >2x peers
-Woodforest National Bank,TX,1: $1-10B Community/Regional,8.98,2.0462842077937466,1.9282854506351814,0.509,9.349308690075121,1,Noncurrent loans >2x peers
-b1BANK,LA,1: $1-10B Community/Regional,8.89,1.2286066700536988,1.2628550114562795,0.509,10.90857874654025,1,Noncurrent loans >2x peers
-Cross River Bank,NJ,1: $1-10B Community/Regional,8.53,0.12280124415822362,2.7887721565566665,0.509,11.78327169172169,1,Noncurrent loans >2x peers
-Forbright Bank,MD,1: $1-10B Community/Regional,8.48,0.6162915457404338,1.445755607533,0.509,11.242420360934487,1,Noncurrent loans >2x peers
-Poppy Bank,CA,1: $1-10B Community/Regional,8.32,1.289339922465934,1.8870581005205753,0.509,9.70680837463081,1,Noncurrent loans >2x peers
-Peapack Private Bank & Trust,NJ,1: $1-10B Community/Regional,7.96,0.8385046688316968,1.0680934664884065,0.509,8.956244950686198,1,Noncurrent loans >2x peers
-Preferred Bank,CA,1: $1-10B Community/Regional,7.73,1.6883065076911115,1.5744484055813492,0.509,10.554006997170486,1,Noncurrent loans >2x peers
-Equity Bank,KS,1: $1-10B Community/Regional,7.71,1.3694129321366908,1.176438829599879,0.509,10.638870758997685,1,Noncurrent loans >2x peers
-Ridgewood Savings Bank,NY,1: $1-10B Community/Regional,7.55,0.6990903867672772,1.8484162158405273,0.509,13.272542924145766,1,Noncurrent loans >2x peers
-Northpointe Bank,MI,1: $1-10B Community/Regional,7.53,1.3165112302041144,1.2321726157656434,0.509,9.540889845794496,1,Noncurrent loans >2x peers
-Bank of India,NY,1: $1-10B Community/Regional,7.42,0.0,0.0,0.509,0.0,1,Leverage ratio <5%
-"TBK BANK, SSB",TX,1: $1-10B Community/Regional,7.4,0.6308564375193229,1.6521322640374294,0.509,9.91349331056806,1,Noncurrent loans >2x peers
-"Mizrahi Tefahot Bank, Ltd.",CA,1: $1-10B Community/Regional,7.39,0.0,0.11795427952460198,0.509,0.0,1,Leverage ratio <5%
-Comenity Bank,DE,1: $1-10B Community/Regional,7.37,4.960281291971875,3.2409172044313435,0.509,13.37571139723387,1,Noncurrent loans >2x peers
-"Pathward, National Association",SD,1: $1-10B Community/Regional,7.31,2.814246958676693,5.284672099385049,0.509,9.90744196637113,1,Noncurrent loans >2x peers
-Cambridge Savings Bank,MA,1: $1-10B Community/Regional,6.98,0.3588372210806066,1.2584285026437494,0.509,10.248742527918584,1,Noncurrent loans >2x peers
-"MashreqBank, PSC",NY,1: $1-10B Community/Regional,6.93,0.0,0.0,0.509,0.0,1,Leverage ratio <5%
-Old Second National Bank,IL,1: $1-10B Community/Regional,6.86,1.6859359035731813,1.076231765480823,0.509,12.046492321697436,1,Noncurrent loans >2x peers
-First National Bank of America,MI,1: $1-10B Community/Regional,6.82,2.788024799534728,1.8972725174266052,0.509,8.132697082502453,1,Noncurrent loans >2x peers
-Midland States Bank,IL,1: $1-10B Community/Regional,6.69,1.221406662866789,1.4315551157772757,0.509,10.082550448969881,1,Noncurrent loans >2x peers
-SMBC MANUBANK,CA,1: $1-10B Community/Regional,6.6,-3.557425110655358,0.3034970913464763,0.509,9.626596656662395,1,Negative ROA
-"United Fidelity Bank, fsb",IN,1: $1-10B Community/Regional,6.49,-0.08754778650013133,0.48575900462913113,0.509,10.161873329192582,1,Negative ROA
-First International Bank & Trust,ND,1: $1-10B Community/Regional,6.18,1.2187738959675438,1.5371078996620868,0.509,9.05634129452251,1,Noncurrent loans >2x peers
-"Shore United Bank, National Association",MD,1: $1-10B Community/Regional,6.15,1.2822774024195747,1.3209126231314336,0.509,10.004687971670924,1,Noncurrent loans >2x peers
-CFG Bank,MD,1: $1-10B Community/Regional,6.12,1.466253255848932,3.8616013808292062,0.509,11.292019306582711,1,Noncurrent loans >2x peers
-CTBC Bank Corp. (USA),CA,1: $1-10B Community/Regional,5.87,0.8717755575843349,1.5542030491591368,0.509,14.667220872281368,1,Noncurrent loans >2x peers
-Emigrant Bank,FL,1: $1-10B Community/Regional,5.68,0.5951855898566308,4.771189929930237,0.509,20.303189679840187,1,Noncurrent loans >2x peers
-First Internet Bank of Indiana,IN,1: $1-10B Community/Regional,5.53,0.31741834037872046,1.5579805331533143,0.509,7.573656537484615,1,Noncurrent loans >2x peers
-Green Dot Bank DBA Bonneville Bank,UT,1: $1-10B Community/Regional,5.44,1.6123284880121367,3.5624157785128014,0.509,8.588111690235618,1,Noncurrent loans >2x peers
-Celtic Bank,UT,1: $1-10B Community/Regional,5.33,3.4120878389083296,3.632375192083211,0.509,18.039194319247258,1,Noncurrent loans >2x peers
-InterBank,OK,1: $1-10B Community/Regional,5.33,3.21889366299185,1.5637325991121651,0.509,11.061778602948266,1,Noncurrent loans >2x peers
-"Barrington Bank & Trust Company, National Association",IL,1: $1-10B Community/Regional,5.17,1.2668719963800965,4.750081947493073,0.509,10.08038143627398,1,Noncurrent loans >2x peers
-Dacotah Bank,SD,1: $1-10B Community/Regional,4.92,1.0883600244091298,1.5199377767434454,0.509,10.072030431163087,1,Noncurrent loans >2x peers
-"Erebor Bank, N.A.",OH,1: $1-10B Community/Regional,4.66,-1.025186377181218,0.0,0.509,38.808648872964966,1,Negative ROA
-First National Bank Texas,TX,1: $1-10B Community/Regional,4.64,1.2137600244767637,1.2322867244764626,0.509,9.120201354931302,1,Noncurrent loans >2x peers
-International Bank of Commerce,TX,1: $1-10B Community/Regional,4.56,1.7349233790803351,9.173599147917336,0.509,14.461360970837076,1,Noncurrent loans >2x peers
-First State Community Bank,MO,1: $1-10B Community/Regional,4.51,1.8233212152271745,1.070904906100662,0.509,11.68272634095272,1,Noncurrent loans >2x peers
-First Federal Bank,FL,1: $1-10B Community/Regional,4.49,1.193388084602943,2.963392605373291,0.509,10.831731422060987,1,Noncurrent loans >2x peers
-HomeTrust Bank,NC,1: $1-10B Community/Regional,4.44,1.5173426460101689,1.3950342146447336,0.509,12.909399660373587,1,Noncurrent loans >2x peers
-First Business Bank,WI,1: $1-10B Community/Regional,4.41,1.4126993566549617,1.0615473217286295,0.509,10.369715075188136,1,Noncurrent loans >2x peers
-Primis Bank,VA,1: $1-10B Community/Regional,4.34,1.0235341129248057,1.8300281018589628,0.509,9.50678740112812,1,Noncurrent loans >2x peers
-"NATIONAL COOPERATIVE BANK, N.A.",OH,1: $1-10B Community/Regional,4.33,1.372369035771598,2.6726434482883055,0.509,11.279865607145302,1,Noncurrent loans >2x peers
-State Bank of India,IL,1: $1-10B Community/Regional,4.32,0.0,0.0,0.509,0.0,1,Leverage ratio <5%
-The Bank of Missouri,MO,1: $1-10B Community/Regional,4.23,0.925295742087579,1.5267655347701807,0.509,9.628648325271511,1,Noncurrent loans >2x peers
-Woori America Bank,NY,1: $1-10B Community/Regional,4.12,0.7230295920588587,1.9153375193895772,0.509,12.779457733281019,1,Noncurrent loans >2x peers
-First Guaranty Bank,LA,1: $1-10B Community/Regional,3.89,0.38589289497161783,2.2996697276811258,0.509,7.093265089064562,1,Noncurrent loans >2x peers
-Gulf Coast Bank and Trust Company,LA,1: $1-10B Community/Regional,3.86,1.106364219021976,1.602726048045286,0.509,9.068348826534772,1,Noncurrent loans >2x peers
-"Capital Bank, National Association",MD,1: $1-10B Community/Regional,3.84,1.2427822554152606,2.0539335351365424,0.509,8.973162064124928,1,Noncurrent loans >2x peers
-"Cornerstone Capital Bank, SSB",TX,1: $1-10B Community/Regional,3.67,0.11421321329906468,3.6231633879819154,0.509,10.260704220186593,1,Noncurrent loans >2x peers
-Parkway Bank and Trust Company,IL,1: $1-10B Community/Regional,3.66,1.2026418528065665,1.053484132123799,0.509,11.496752067105643,1,Noncurrent loans >2x peers
-SouthEast Bank,TN,1: $1-10B Community/Regional,3.58,0.7512870469312017,2.6554152547914014,0.509,8.514945903587329,1,Noncurrent loans >2x peers
-"MVB Bank, Inc",WV,1: $1-10B Community/Regional,3.5,1.4313416736634208,1.180466912965753,0.509,10.27200958846088,1,Noncurrent loans >2x peers
-Northern Bank & Trust Company,MA,1: $1-10B Community/Regional,3.38,1.896964433240833,2.0676496359810543,0.509,14.550875457404974,1,Noncurrent loans >2x peers
-Lone Star National Bank,TX,1: $1-10B Community/Regional,3.28,1.44184512866979,1.0555168592239992,0.509,12.868367291787328,1,Noncurrent loans >2x peers
-Stearns Bank National Association,MN,1: $1-10B Community/Regional,3.27,2.0930499256293316,2.654786615050445,0.509,15.418431199932892,1,Noncurrent loans >2x peers
-Bank of Guam,GU,1: $1-10B Community/Regional,3.24,0.6302674676005192,1.8871055475210503,0.509,8.33885261831566,1,Noncurrent loans >2x peers
-"Academy Bank, National Association",MO,1: $1-10B Community/Regional,3.23,1.0508982657674442,1.0476676955005184,0.509,14.349178794750644,1,Noncurrent loans >2x peers
-First Citizens Community Bank,PA,1: $1-10B Community/Regional,3.19,1.4264858445376194,1.704791350450674,0.509,9.643091817977659,1,Noncurrent loans >2x peers
-Unity Bank,NJ,1: $1-10B Community/Regional,3.18,1.9077172209254794,1.2301342465916747,0.509,12.884326814471311,1,Noncurrent loans >2x peers
-Farmers Bank & Trust Company,AR,1: $1-10B Community/Regional,3.16,1.4407819133257946,1.3202649019723403,0.509,9.86584439026927,1,Noncurrent loans >2x peers
-Monet Bank,TX,1: $1-10B Community/Regional,3.16,4.063214467881584,25.755777989596428,0.509,31.688150255107704,1,Noncurrent loans >2x peers
-Centreville Bank,RI,1: $1-10B Community/Regional,3.15,1.2960906054553833,1.7966910328433279,0.509,13.35444779424367,1,Noncurrent loans >2x peers
-Citizens & Northern Bank,PA,1: $1-10B Community/Regional,3.14,0.9615726602076984,1.7033703740838235,0.509,9.964995614749963,1,Noncurrent loans >2x peers
-Guaranty Bank and Trust Company,MS,1: $1-10B Community/Regional,3.07,1.109711487688756,2.01037807665332,0.509,10.421360177255362,1,Noncurrent loans >2x peers
-Midwest BankCentre,MO,1: $1-10B Community/Regional,3.07,1.340760499646134,1.0692393752032512,0.509,12.14519482500402,1,Noncurrent loans >2x peers
-"CB&S Bank, Inc.",AL,1: $1-10B Community/Regional,3.07,0.7134979653570529,1.1490010440188283,0.509,10.423493486713815,1,Noncurrent loans >2x peers
-Uplift Bank,AR,1: $1-10B Community/Regional,3.01,0.8939212517873543,1.419699659096249,0.509,11.852847199692475,1,Noncurrent loans >2x peers
-Nelnet Bank,UT,1: $1-10B Community/Regional,3.0,1.2318014790005425,2.172724779885074,0.509,15.938822168898426,1,Noncurrent loans >2x peers
-"NEXTIER BANK, NATIONAL ASSOCIATION",PA,1: $1-10B Community/Regional,2.93,1.3826449688980076,1.4867376781896502,0.509,9.638438431746414,1,Noncurrent loans >2x peers
-Wayne Bank,PA,1: $1-10B Community/Regional,2.91,0.966731051064962,1.2089152862202837,0.509,8.822242691764744,1,Noncurrent loans >2x peers
-West Texas National Bank,TX,1: $1-10B Community/Regional,2.88,1.5906120755689406,1.6713684391604418,0.509,10.51586320531049,1,Noncurrent loans >2x peers
-BayCoast Bank,MA,1: $1-10B Community/Regional,2.86,0.5090433189373119,1.4542108499559825,0.509,8.291879818761434,1,Noncurrent loans >2x peers
-"Industrial and Commercial Bank of China USA, National Association",NY,1: $1-10B Community/Regional,2.86,0.6656889350773629,4.20456752393268,0.509,17.255383005109827,1,Noncurrent loans >2x peers
-American Momentum Bank,TX,1: $1-10B Community/Regional,2.85,1.2732446365074774,3.519053794823173,0.509,19.241801210247537,1,Noncurrent loans >2x peers
-Orange Bank & Trust Company,NY,1: $1-10B Community/Regional,2.79,1.8847482211638387,1.1205478008527472,0.509,13.152686090096562,1,Noncurrent loans >2x peers
-"Sunrise Banks, National Association",SD,1: $1-10B Community/Regional,2.78,0.34800175932198324,1.3421150808191622,0.509,10.182736539201978,1,Noncurrent loans >2x peers
-Ion Bank,CT,1: $1-10B Community/Regional,2.78,0.9270534475282919,1.494959378211448,0.509,11.910846006339307,1,Noncurrent loans >2x peers
-Lead Bank,MO,1: $1-10B Community/Regional,2.76,1.58684815322293,3.258392562703358,0.509,7.395993322822275,1,Noncurrent loans >2x peers
-Open Bank,CA,1: $1-10B Community/Regional,2.75,1.2020402075779668,2.0941375200296797,0.509,10.147272100149612,1,Noncurrent loans >2x peers
-Home Federal Bank of Tennessee,TN,1: $1-10B Community/Regional,2.73,0.31331948620001726,3.9194437341779778,0.509,17.156126840975983,1,Noncurrent loans >2x peers
-Cornerstone Bank,NE,1: $1-10B Community/Regional,2.73,1.2425878879200916,1.5472832789957263,0.509,9.878865278016056,1,Noncurrent loans >2x peers
-CalPrivate Bank,CA,1: $1-10B Community/Regional,2.71,2.0216996263938407,1.2610627249176523,0.509,11.517601889084796,1,Noncurrent loans >2x peers
-Interaudi Bank,NY,1: $1-10B Community/Regional,2.68,1.236178880406965,2.356109814610604,0.509,10.021664158353346,1,Noncurrent loans >2x peers
-"INB, National Association",IL,1: $1-10B Community/Regional,2.68,1.1987131905714554,1.099035683831668,0.509,9.443239924183787,1,Noncurrent loans >2x peers
-Republic Bank of Chicago,IL,1: $1-10B Community/Regional,2.61,1.3563013676184859,1.2727339955533927,0.509,12.573909949600507,1,Noncurrent loans >2x peers
-Dedham Institution for Savings,MA,1: $1-10B Community/Regional,2.6,0.8805319205415725,1.1513680082173872,0.509,11.394831628704772,1,Noncurrent loans >2x peers
-KS StateBank,KS,1: $1-10B Community/Regional,2.6,1.9490157175471978,2.493799528159216,0.509,12.965242975474132,1,Noncurrent loans >2x peers
-Fidelity Bank & Trust,IA,1: $1-10B Community/Regional,2.6,1.2992572762209653,1.2621218336285374,0.509,8.977787431003502,1,Noncurrent loans >2x peers
-"Wells Fargo Bank South Central, National Association",TX,1: $1-10B Community/Regional,2.59,1.6215375960442358,1.2381476180094837,0.509,29.691711199216336,1,Noncurrent loans >2x peers
-State Bank of Texas,TX,1: $1-10B Community/Regional,2.59,4.240736806108307,2.1552940637128097,0.509,15.705473024221911,1,Noncurrent loans >2x peers
-Meridian Bank,PA,1: $1-10B Community/Regional,2.59,0.7596426788268854,3.675573565213653,0.509,9.722628944161864,1,Noncurrent loans >2x peers
-Community National Bank,TX,1: $1-10B Community/Regional,2.54,2.103291233172963,1.6593663115380883,0.509,12.682601145198843,1,Noncurrent loans >2x peers
-Bank Five Nine,WI,1: $1-10B Community/Regional,2.53,1.3203423900975986,1.9124837471484517,0.509,9.770177578191737,1,Noncurrent loans >2x peers
-"Newtek Bank, National Association",FL,1: $1-10B Community/Regional,2.47,4.402542597877482,7.1856634893142255,0.509,8.610542311625865,1,Noncurrent loans >2x peers
-Somerset Trust Company,PA,1: $1-10B Community/Regional,2.47,1.1575291441789477,1.4948125956239051,0.509,9.10059687944439,1,Noncurrent loans >2x peers
-"Credit One Bank, National Association",NV,1: $1-10B Community/Regional,2.44,25.34635181167293,3.185471942032039,0.509,28.172881508763897,1,Noncurrent loans >2x peers
-Allied Irish Banks,NY,1: $1-10B Community/Regional,2.43,0.0,0.0,0.509,0.0,1,Leverage ratio <5%
-First Western Bank & Trust,ND,1: $1-10B Community/Regional,2.39,0.9635180762579264,1.4248488551783394,0.509,9.614504359669501,1,Noncurrent loans >2x peers
-"Pibank, National Association",FL,1: $1-10B Community/Regional,2.37,-0.48513795216638245,0.12767902648683013,0.509,9.710168242974353,1,Negative ROA
-Bank Iowa,IA,1: $1-10B Community/Regional,2.35,1.3014668389134283,1.3761166652197045,0.509,8.937143620096602,1,Noncurrent loans >2x peers
-First Bank of the Lake,MO,1: $1-10B Community/Regional,2.34,0.8303325529933406,3.699320495437402,0.509,7.083360361621424,1,Noncurrent loans >2x peers
-Farmers and Merchants Trust Company of Chambersburg,PA,1: $1-10B Community/Regional,2.34,1.26508929370285,1.0989726146263579,0.509,8.82992731441498,1,Noncurrent loans >2x peers
-The Bank of Commerce,ID,1: $1-10B Community/Regional,2.34,2.1294229970337226,1.3477755367028665,0.509,15.69355733030755,1,Noncurrent loans >2x peers
-Hanover Community Bank,NY,1: $1-10B Community/Regional,2.33,0.6276973465187691,1.4164185601810457,0.509,9.75754326191074,1,Noncurrent loans >2x peers
-"Blue Ridge Bank,  National Association",VA,1: $1-10B Community/Regional,2.31,0.011802641290613205,1.6822582185435788,0.509,11.227722914472803,1,Noncurrent loans >2x peers
-"Golden Bank, National Association",TX,1: $1-10B Community/Regional,2.28,1.593490844276205,2.159748510892555,0.509,13.742266393656125,1,Noncurrent loans >2x peers
-Plumas Bank,CA,1: $1-10B Community/Regional,2.28,1.7999963367492402,1.548422420560316,0.509,11.765170263693769,1,Noncurrent loans >2x peers
-Country Bank for Savings,MA,1: $1-10B Community/Regional,2.24,0.8105590677579818,1.143089787353982,0.509,14.838402094866723,1,Noncurrent loans >2x peers
-Regent Bank,OK,1: $1-10B Community/Regional,2.24,0.9384650896936355,2.505156921181713,0.509,9.854262629313599,1,Noncurrent loans >2x peers
-MainStreet Bank,VA,1: $1-10B Community/Regional,2.24,0.9032808376514878,3.1467727211582206,0.509,12.782867616485014,1,Noncurrent loans >2x peers
-First Bank Chicago,IL,1: $1-10B Community/Regional,2.23,0.277271959101017,1.0937051656375394,0.509,9.09178737678557,1,Noncurrent loans >2x peers
-Maspeth Federal Savings and Loan Association,NY,1: $1-10B Community/Regional,2.21,1.0953934912606198,1.2221039821995021,0.509,34.88591927671709,1,Noncurrent loans >2x peers
-Citizens National Bank of Texas,TX,1: $1-10B Community/Regional,2.19,2.4917950723504103,1.4162197329067907,0.509,12.197742971793032,1,Noncurrent loans >2x peers
-Security State Bank & Trust,TX,1: $1-10B Community/Regional,2.18,2.068317679096368,2.218539938989509,0.509,12.582345656459019,1,Noncurrent loans >2x peers
-"CFBank, National Association",OH,1: $1-10B Community/Regional,2.17,1.1989845982460026,1.1432657068026917,0.509,11.635532862276508,1,Noncurrent loans >2x peers
-First Fed Bank,WA,1: $1-10B Community/Regional,2.11,0.19602931313211017,1.2841289293434948,0.509,9.638414749139892,1,Noncurrent loans >2x peers
-Starion Bank,ND,1: $1-10B Community/Regional,2.1,1.1396610361114967,1.4522700384213671,0.509,9.448518840086097,1,Noncurrent loans >2x peers
-Gateway First Bank,OK,1: $1-10B Community/Regional,2.06,1.3306096613631786,4.359762917272223,0.509,14.140658053177987,1,Noncurrent loans >2x peers
-First Financial Bank,AR,1: $1-10B Community/Regional,2.04,2.1808314373116335,3.639799841323551,0.509,11.150536462737671,1,Noncurrent loans >2x peers
-Peoples Bank,IN,1: $1-10B Community/Regional,2.04,0.4310931577664338,1.0996919347507703,0.509,9.314073510405246,1,Noncurrent loans >2x peers
-Beneficial State Bank,CA,1: $1-10B Community/Regional,2.03,0.14056100752098305,2.5330521923046057,0.509,11.223679011807025,1,Noncurrent loans >2x peers
-TruNorth Bank,MA,1: $1-10B Community/Regional,2.02,0.5245890967834501,1.670318727585372,0.509,9.820957443263737,1,Noncurrent loans >2x peers
-Bank of Springfield,IL,1: $1-10B Community/Regional,2.0,1.3019477796146057,1.434185737893881,0.509,9.216791058494797,1,Noncurrent loans >2x peers
-Commonwealth Business Bank,CA,1: $1-10B Community/Regional,1.97,1.0923438679985567,1.8836280459598156,0.509,13.932884630417888,1,Noncurrent loans >2x peers
-"BankWest, Inc.",SD,1: $1-10B Community/Regional,1.93,0.6876412682905947,2.762505485952411,0.509,9.20812637176693,1,Noncurrent loans >2x peers
-Great Plains National Bank,OK,1: $1-10B Community/Regional,1.93,1.8112620691816745,1.3345019512972205,0.509,9.423697082933383,1,Noncurrent loans >2x peers
-The Lowell Five Cent Savings Bank,MA,1: $1-10B Community/Regional,1.9,0.7708338820731668,1.0296321590499498,0.509,12.683166315303088,1,Noncurrent loans >2x peers
-Blue Foundry Bank,NJ,1: $1-10B Community/Regional,1.89,-1.3120427053994708,0.8209742427577058,0.509,14.639015993431773,1,Negative ROA
-Security National Bank of Omaha,NE,1: $1-10B Community/Regional,1.86,1.4606778873286193,1.0320723714066433,0.509,10.581200597191382,1,Noncurrent loans >2x peers
-Bank Of Clarke,VA,1: $1-10B Community/Regional,1.85,1.0201260003649844,1.07392091408832,0.509,12.265279015127929,1,Noncurrent loans >2x peers
-Cornerstone Bank,ND,1: $1-10B Community/Regional,1.85,1.246445024481687,2.3497324235514183,0.509,9.625572164122522,1,Noncurrent loans >2x peers
-Legacy Bank & Trust Company,MO,1: $1-10B Community/Regional,1.85,1.1740726084057482,1.4661176116921086,0.509,11.905840300645114,1,Noncurrent loans >2x peers
-North Easton Savings Bank,MA,1: $1-10B Community/Regional,1.84,0.7645389567483978,1.6369227332012946,0.509,11.192061333425869,1,Noncurrent loans >2x peers
-Wellworth Bank,TN,1: $1-10B Community/Regional,1.84,1.3020113196044576,1.394979086771919,0.509,9.916123009280959,1,Noncurrent loans >2x peers
-Bank of New England,NH,1: $1-10B Community/Regional,1.82,2.1651890896737642,1.7268157514982607,0.509,16.782392375091167,1,Noncurrent loans >2x peers
-CCFBank National Association,WI,1: $1-10B Community/Regional,1.81,0.7362782244606263,2.281858147459817,0.509,11.212738931449945,1,Noncurrent loans >2x peers
-North Dallas Bank & Trust Co.,TX,1: $1-10B Community/Regional,1.81,0.4877332918975847,1.542094165465671,0.509,10.2185142115369,1,Noncurrent loans >2x peers
-Ives Bank,CT,1: $1-10B Community/Regional,1.73,1.0842116041182812,1.411643704123139,0.509,13.868656860160094,1,Noncurrent loans >2x peers
-Foresight Bank,IL,1: $1-10B Community/Regional,1.71,1.0195896964289994,1.5081240781322904,0.509,11.269895911127707,1,Noncurrent loans >2x peers
-First State Bank of Uvalde,TX,1: $1-10B Community/Regional,1.68,1.1933117624040812,1.2696088497629527,0.509,15.658420871300644,1,Noncurrent loans >2x peers
-Main Street Bank,MA,1: $1-10B Community/Regional,1.67,0.626843322512102,1.6874560745071976,0.509,12.035303191309069,1,Noncurrent loans >2x peers
-The Ohio Valley Bank Company,OH,1: $1-10B Community/Regional,1.65,0.8874481998917706,1.4455079258545949,0.509,9.734581948973755,1,Noncurrent loans >2x peers
-US Metro Bank,CA,1: $1-10B Community/Regional,1.64,1.0102531142951363,1.544736018877514,0.509,10.416449018790932,1,Noncurrent loans >2x peers
-FFB Bank,CA,1: $1-10B Community/Regional,1.62,1.3252084857965447,3.5366389046185955,0.509,12.195208494305339,1,Noncurrent loans >2x peers
-Bluestone Bank,MA,1: $1-10B Community/Regional,1.62,0.30299433718745944,1.040225519148501,0.509,9.52349410758039,1,Noncurrent loans >2x peers
-Bankhometown,MA,1: $1-10B Community/Regional,1.6,0.6494980686110394,2.7415385119771063,0.509,11.239957632199529,1,Noncurrent loans >2x peers
-Troy Bank & Trust Company,AL,1: $1-10B Community/Regional,1.6,1.3650260715590516,1.350291647046314,0.509,12.83068808172287,1,Noncurrent loans >2x peers
-PrimeSouth Bank,GA,1: $1-10B Community/Regional,1.6,1.9167793730680647,1.4820058925500248,0.509,12.025263496342973,1,Noncurrent loans >2x peers
-Landmark National Bank,KS,1: $1-10B Community/Regional,1.6,1.3312581298981043,1.1799092669572968,0.509,10.165335543995072,1,Noncurrent loans >2x peers
-"Transportation Alliance Bank, Inc. d/b/a TAB Bank",UT,1: $1-10B Community/Regional,1.59,1.045150038668629,1.794723010818691,0.509,11.738223656022381,1,Noncurrent loans >2x peers
-Exchange Bank,NE,1: $1-10B Community/Regional,1.58,2.1337288836471675,3.492224448051083,0.509,11.386663051773306,1,Noncurrent loans >2x peers
-Newburyport Five Cents Savings Bank,MA,1: $1-10B Community/Regional,1.57,0.3880784102464184,1.6627602982544762,0.509,9.763896122848998,1,Noncurrent loans >2x peers
-First Keystone Community Bank,PA,1: $1-10B Community/Regional,1.57,0.8130186806127812,2.11368460041817,0.509,9.690011190703498,1,Noncurrent loans >2x peers
-Union Bank,VT,1: $1-10B Community/Regional,1.56,0.8008704642656665,1.349957963942404,0.509,7.819010700667545,1,Noncurrent loans >2x peers
-Quill Bank,UT,1: $1-10B Community/Regional,1.56,5.290861724893368,2.5392354984790235,0.509,14.424261225391158,1,Noncurrent loans >2x peers
-Solera National Bank,CO,1: $1-10B Community/Regional,1.55,1.7123856883123931,1.4498423456215206,0.509,8.626875227033006,1,Noncurrent loans >2x peers
-First Bank Midwest,IN,1: $1-10B Community/Regional,1.55,0.7202805661805262,1.7786921045434692,0.509,10.899691013920302,1,Noncurrent loans >2x peers
-Dieterich Bank,IL,1: $1-10B Community/Regional,1.55,0.6847731720974196,1.8711014751908377,0.509,8.421269414045854,1,Noncurrent loans >2x peers
-The Moody National Bank,TX,1: $1-10B Community/Regional,1.54,0.9598744419787861,1.0326758853110303,0.509,15.8690171464863,1,Noncurrent loans >2x peers
-Peoples State Bank,WI,1: $1-10B Community/Regional,1.5,1.0979902704441467,1.4021411097249037,0.509,10.1707287211249,1,Noncurrent loans >2x peers
-Pathfinder Bank,NY,1: $1-10B Community/Regional,1.49,0.9371304046907941,4.690477654146432,0.509,9.635651765699349,1,Noncurrent loans >2x peers
-United Bank,AL,1: $1-10B Community/Regional,1.48,1.3074797102223756,1.354869729779644,0.509,15.787100995163414,1,Noncurrent loans >2x peers
-Union County Savings Bank,NJ,1: $1-10B Community/Regional,1.48,-1.4499650680881553,0.9081836974060226,0.509,7.772420811298407,1,Negative ROA
-The Dart Bank,MI,1: $1-10B Community/Regional,1.47,0.9653761128738815,1.7528607768143973,0.509,8.645229968248554,1,Noncurrent loans >2x peers
-Riverview Bank,WA,1: $1-10B Community/Regional,1.47,-0.765013215400554,0.7993238812072453,0.509,10.960625901321626,1,Negative ROA
-Central Bank Illinois,IL,1: $1-10B Community/Regional,1.46,0.975397631413088,1.852544280833368,0.509,10.39029338992812,1,Noncurrent loans >2x peers
-Apex Bank,TN,1: $1-10B Community/Regional,1.46,2.193299408238219,2.491173220718047,0.509,14.464414611006355,1,Noncurrent loans >2x peers
-Northwest Bank,ID,1: $1-10B Community/Regional,1.45,1.427602083593851,3.790592389390373,0.509,16.565602493440633,1,Noncurrent loans >2x peers
-Citizens Alliance Bank,MN,1: $1-10B Community/Regional,1.44,0.19746608082926598,1.4750372611361164,0.509,9.814621233306113,1,Noncurrent loans >2x peers
-GBank,NV,1: $1-10B Community/Regional,1.43,1.3123801142850569,4.964396284829721,0.509,13.150677068166036,1,Noncurrent loans >2x peers
-"Armed Forces Bank, National Association",KS,1: $1-10B Community/Regional,1.42,1.700175754794076,1.2055243445692885,0.509,13.922165606196335,1,Noncurrent loans >2x peers
-Citizens Bank,TN,1: $1-10B Community/Regional,1.42,1.940879440780607,1.1385575058299366,0.509,12.645844412877052,1,Noncurrent loans >2x peers
-SULLIVAN BANK,MO,1: $1-10B Community/Regional,1.4,1.1291086679844304,1.4519437052666349,0.509,8.754597484350871,1,Noncurrent loans >2x peers
-1st Financial Bank USA,SD,1: $1-10B Community/Regional,1.4,0.983084183949169,1.5128229805641806,0.509,16.337010949917495,1,Noncurrent loans >2x peers
-Ulster Savings Bank,NY,1: $1-10B Community/Regional,1.39,0.5545993728330688,1.5414151289024423,0.509,9.787977360704815,1,Noncurrent loans >2x peers
-First American Bank and Trust,LA,1: $1-10B Community/Regional,1.38,1.1143959260766616,1.2813121761566963,0.509,13.810484447060572,1,Noncurrent loans >2x peers
-State Bank of India (California),CA,1: $1-10B Community/Regional,1.38,1.0952673865201519,1.1067094099466048,0.509,14.04850166561888,1,Noncurrent loans >2x peers
-Wallis Bank,TX,1: $1-10B Community/Regional,1.38,2.020571216153456,1.426834545355802,0.509,10.09602281917561,1,Noncurrent loans >2x peers
-County National Bank,MI,1: $1-10B Community/Regional,1.36,1.000844869045298,2.622497911269316,0.509,9.338816532830956,1,Noncurrent loans >2x peers
-Century Bank,NM,1: $1-10B Community/Regional,1.36,0.9523179095836437,1.0708901086156417,0.509,10.251842079597493,1,Noncurrent loans >2x peers
-First Bank of Alabama,AL,1: $1-10B Community/Regional,1.36,1.308894005399607,3.3986193610531386,0.509,9.81599123929557,1,Noncurrent loans >2x peers
-InBank,NM,1: $1-10B Community/Regional,1.35,1.0830789951910864,1.3117933039772818,0.509,11.455729285457364,1,Noncurrent loans >2x peers
-TownBridge Bank,MS,1: $1-10B Community/Regional,1.35,2.221234733242572,1.9393282931721336,0.509,8.832803309092574,1,Noncurrent loans >2x peers
-Sabine State Bank and Trust Company,LA,1: $1-10B Community/Regional,1.35,1.7423726115441824,1.660294443979614,0.509,8.276582297485035,1,Noncurrent loans >2x peers
-Blue Sky Bank,OK,1: $1-10B Community/Regional,1.35,0.9459366844241363,2.0580434493456523,0.509,9.078538812785387,1,Noncurrent loans >2x peers
-Studio Bank,TN,1: $1-10B Community/Regional,1.34,0.7147473826446821,1.0311936565789728,0.509,9.48801867007822,1,Noncurrent loans >2x peers
-"Patriot Bank, National Association",CT,1: $1-10B Community/Regional,1.32,0.6998366212756457,2.7527303030103143,0.509,9.6024992124828,1,Noncurrent loans >2x peers
-Fidelity Co-operative Bank,MA,1: $1-10B Community/Regional,1.31,0.8045692911564561,4.44029563876716,0.509,9.856741487512208,1,Noncurrent loans >2x peers
-Jonesboro State Bank,LA,1: $1-10B Community/Regional,1.3,1.8960193054971948,1.6436191228763335,0.509,7.665974711918914,1,Noncurrent loans >2x peers
-Plains Commerce Bank,SD,1: $1-10B Community/Regional,1.3,1.3379929700732334,1.2155374833762798,0.509,10.029599313408099,1,Noncurrent loans >2x peers
-The Richwood Banking Company,OH,1: $1-10B Community/Regional,1.3,1.2604395763303433,1.284824057238394,0.509,10.763781737656565,1,Noncurrent loans >2x peers
-Synergy Bank,LA,1: $1-10B Community/Regional,1.28,1.6044379352753528,2.0666059904966043,0.509,11.258611862500453,1,Noncurrent loans >2x peers
-nbkc bank,KS,1: $1-10B Community/Regional,1.24,2.227771010308327,1.446737958686162,0.509,17.130678076625326,1,Noncurrent loans >2x peers
-Dayspring Bank,NE,1: $1-10B Community/Regional,1.23,1.058210250494092,1.7298024139142005,0.509,10.714447183616699,1,Noncurrent loans >2x peers
-FIDELITY BANK,LA,1: $1-10B Community/Regional,1.23,0.12703163284978297,1.847738815382945,0.509,20.319002322339447,1,Noncurrent loans >2x peers
-"First Bankers Trust Company, National Association",IL,1: $1-10B Community/Regional,1.22,0.6789267821828032,1.2791158364373783,0.509,9.995171215491732,1,Noncurrent loans >2x peers
-Citizens State Bank,TX,1: $1-10B Community/Regional,1.22,1.6530878160664397,1.9920475934302546,0.509,12.948701568997564,1,Noncurrent loans >2x peers
-MutualOne Bank,MA,1: $1-10B Community/Regional,1.22,0.8829170441622175,5.919405373574457,0.509,21.084993573264782,1,Noncurrent loans >2x peers
-West Michigan Community Bank,MI,1: $1-10B Community/Regional,1.21,1.4554910988874339,1.399700720625672,0.509,9.215715893509865,1,Noncurrent loans >2x peers
-Bank of the Orient,CA,1: $1-10B Community/Regional,1.21,0.7601437581129903,2.1593837600047645,0.509,11.654875456661717,1,Noncurrent loans >2x peers
-Commerce West Bank,CA,1: $1-10B Community/Regional,1.2,1.1971950295209766,1.225035304257931,0.509,11.14471389654862,1,Noncurrent loans >2x peers
-Helm Bank USA,FL,1: $1-10B Community/Regional,1.19,1.0892330835158832,1.6456370908862878,0.509,11.184590576720515,1,Noncurrent loans >2x peers
-The Dime Bank,PA,1: $1-10B Community/Regional,1.19,1.71258780580396,1.3013562996564896,0.509,11.741616750667385,1,Noncurrent loans >2x peers
-Metro Bank,AL,1: $1-10B Community/Regional,1.18,1.4126339885588461,1.1779714789188716,0.509,14.68410852062221,1,Noncurrent loans >2x peers
-PriorityOne Bank,MS,1: $1-10B Community/Regional,1.18,2.0331576830523614,1.5808405397582685,0.509,11.889788194216248,1,Noncurrent loans >2x peers
-First General Bank,CA,1: $1-10B Community/Regional,1.17,2.3114919527155586,1.8283971341272909,0.509,26.29498040886008,1,Noncurrent loans >2x peers
-Pointbank,TX,1: $1-10B Community/Regional,1.16,0.9538271553876196,1.765156940372117,0.509,8.991384591657063,1,Noncurrent loans >2x peers
-Bank of Washington,MO,1: $1-10B Community/Regional,1.15,0.8642041390317604,3.4984061986017245,0.509,12.473506349775349,1,Noncurrent loans >2x peers
-First Arkansas Bank and Trust,AR,1: $1-10B Community/Regional,1.14,1.611626569281174,1.627533412812951,0.509,10.73635929025652,1,Noncurrent loans >2x peers
-The Bank of Fayette County,TN,1: $1-10B Community/Regional,1.14,0.98297165437406,1.0856604621790273,0.509,9.587346391380587,1,Noncurrent loans >2x peers
-St. Louis Bank,MO,1: $1-10B Community/Regional,1.11,0.9208712668076099,2.8668323273790075,0.509,8.81046758017922,1,Noncurrent loans >2x peers
-Bank of Labor,KS,1: $1-10B Community/Regional,1.11,0.9098887802012977,3.148982224457223,0.509,7.986686557780284,1,Noncurrent loans >2x peers
-"Liberty Savings Bank, F.S.B.",OH,1: $1-10B Community/Regional,1.11,0.3630882422885627,1.4202019011202205,0.509,9.613861492588665,1,Noncurrent loans >2x peers
-"First National Bank, Ames, Iowa",IA,1: $1-10B Community/Regional,1.11,1.231976324030421,1.4068774967616726,0.509,9.864433219099881,1,Noncurrent loans >2x peers
-TrailWest Bank,MT,1: $1-10B Community/Regional,1.11,1.7601188060192015,1.8160476923317466,0.509,8.617865267128924,1,Noncurrent loans >2x peers
-The Evangeline Bank and Trust Company,LA,1: $1-10B Community/Regional,1.11,1.7947393348380518,1.2438083808122715,0.509,14.224223779208309,1,Noncurrent loans >2x peers
-"T Bank, National Association",TX,1: $1-10B Community/Regional,1.1,1.2199654058738436,2.888490989307622,0.509,10.665274749781792,1,Noncurrent loans >2x peers
-Generations Bank,AR,1: $1-10B Community/Regional,1.09,1.1935884592514414,1.5054032758827611,0.509,11.514871943247234,1,Noncurrent loans >2x peers
-Prime Alliance Bank,UT,1: $1-10B Community/Regional,1.09,3.4067174368719937,1.5984283760904157,0.509,11.529910716785729,1,Noncurrent loans >2x peers
-Pioneer Bank,NM,1: $1-10B Community/Regional,1.09,2.584451053423047,1.7136860811174468,0.509,12.31683734673634,1,Noncurrent loans >2x peers
-The First National Bank of Bemidji,MN,1: $1-10B Community/Regional,1.08,1.4220825292405626,1.990970185572347,0.509,11.14102017893799,1,Noncurrent loans >2x peers
-The First National Bank of McGregor,TX,1: $1-10B Community/Regional,1.08,1.089600776426695,2.7233115468409586,0.509,9.54590438824984,1,Noncurrent loans >2x peers
-The Federal Savings Bank,IL,1: $1-10B Community/Regional,1.08,0.05289834276180423,2.692323182046773,0.509,15.855920735719012,1,Noncurrent loans >2x peers
-MountainOne Bank,MA,1: $1-10B Community/Regional,1.08,1.2161617550118873,1.0553840601273727,0.509,14.745449031120392,1,Noncurrent loans >2x peers
-Amerasia Bank,NY,1: $1-10B Community/Regional,1.08,1.7912021384118904,1.5856190473872396,0.509,15.120567295962495,1,Noncurrent loans >2x peers
-"Brooks Bank, National Association",OK,1: $1-10B Community/Regional,1.07,2.0986076292622684,2.610187757722602,0.509,13.312433671363715,1,Noncurrent loans >2x peers
-Crescent Bank,LA,1: $1-10B Community/Regional,1.07,8.336080647785522,1.279446925552214,0.509,15.009553635869993,1,Noncurrent loans >2x peers
-Centennial Bank,TN,1: $1-10B Community/Regional,1.06,0.9840674789128397,1.2598465091225208,0.509,9.821456398245259,1,Noncurrent loans >2x peers
-CommerceOne Bank,AL,1: $1-10B Community/Regional,1.06,-0.1614620907623072,0.0,0.509,9.014557555189484,1,Negative ROA
-Border Bank,ND,1: $1-10B Community/Regional,1.06,1.306148684890688,1.0689842597419885,0.509,9.070499606461526,1,Noncurrent loans >2x peers
-FirsTier Bank,NE,1: $1-10B Community/Regional,1.05,0.767256098068271,4.512732378297853,0.509,11.430603657564676,1,Noncurrent loans >2x peers
-Security Financial Bank,WI,1: $1-10B Community/Regional,1.04,1.6368037550203791,1.4377972597679312,0.509,9.668487571889223,1,Noncurrent loans >2x peers
-The Freedom Bank of Virginia,VA,1: $1-10B Community/Regional,1.04,0.44537201214547173,3.263774737161629,0.509,11.059126629223988,1,Noncurrent loans >2x peers
-First Southern Bank,IL,1: $1-10B Community/Regional,1.04,1.3709780250438377,2.9971800397448156,0.509,10.852888086642599,1,Noncurrent loans >2x peers
-First Central Savings Bank,NY,1: $1-10B Community/Regional,1.03,0.9711513509471805,1.186253786213162,0.509,10.29878388484298,1,Noncurrent loans >2x peers
-R Bank,TX,1: $1-10B Community/Regional,1.03,0.7242130472999656,1.545392246951267,0.509,9.010771074647959,1,Noncurrent loans >2x peers
-Walden Savings Bank,NY,1: $1-10B Community/Regional,1.02,1.006653366452373,1.0526830136152183,0.509,10.18819019623421,1,Noncurrent loans >2x peers
-Adirondack Bank,NY,1: $1-10B Community/Regional,1.01,-2.117984097366266,0.7193593555382608,0.509,7.2519126689452165,1,Negative ROA
-"Presidential Bank, FSB",MD,1: $1-10B Community/Regional,1.01,0.4885664705326675,1.638145180026194,0.509,9.633832027867829,1,Noncurrent loans >2x peers
+Bank of China,NY,2: $10-100B Regional,43.77,0.0,1.5579313667773973,0.664,0.0,2,Noncurrent loans >2x peers; Leverage ratio <5%
+Banc of California,CA,2: $10-100B Regional,34.86,-0.2299397614391533,2.5415274936923264,0.664,9.77106884102428,2,Noncurrent loans >2x peers; Negative ROA
+Bank Hapoalim B.M.,NY,2: $10-100B Regional,12.12,0.0,1.7090044826399378,0.664,0.0,2,Noncurrent loans >2x peers; Leverage ratio <5%
+"United Fidelity Bank, fsb",IN,1: $1-10B Community/Regional,5.92,-5.317790950844962,70.62832786928112,0.528,5.818776212904364,2,Noncurrent loans >2x peers; Negative ROA
+Coastal Community Bank,WA,1: $1-10B Community/Regional,5.27,-0.36061468071683805,1.9242621015075363,0.528,9.30348830749713,2,Noncurrent loans >2x peers; Negative ROA
+CERT 58339,,1: $1-10B Community/Regional,4.83,0.0,8.186978632989057,0.528,0.0,2,Noncurrent loans >2x peers; Leverage ratio <5%
+The Bank of East Asia Ltd.,NY,1: $1-10B Community/Regional,3.85,0.0,1.089429739573294,0.528,0.0,2,Noncurrent loans >2x peers; Leverage ratio <5%
+"Cornerstone Capital Bank, SSB",TX,1: $1-10B Community/Regional,3.42,-0.005110657612091838,4.459513282328533,0.528,10.282719843675869,2,Noncurrent loans >2x peers; Negative ROA
+BCB Community Bank,NJ,1: $1-10B Community/Regional,3.02,-5.8046191285679605,1.971847516442131,0.528,8.989521210283364,2,Noncurrent loans >2x peers; Negative ROA
+"Blue Ridge Bank,  National Association",VA,1: $1-10B Community/Regional,2.33,-0.14170940895066403,1.322964747089467,0.528,11.24521385311408,2,Noncurrent loans >2x peers; Negative ROA
+Lincoln Savings Bank,IA,1: $1-10B Community/Regional,1.74,-0.6159115898004186,3.6846315699001506,0.528,9.267001066319503,2,Noncurrent loans >2x peers; Negative ROA
+Union County Savings Bank,NJ,1: $1-10B Community/Regional,1.41,-1.8711760902976777,1.0767046365648079,0.528,7.2681323687321715,2,Noncurrent loans >2x peers; Negative ROA
+SouthPoint Bank,AL,1: $1-10B Community/Regional,1.25,-1.3586261979692755,1.6753155599535146,0.528,7.37727300591274,2,Noncurrent loans >2x peers; Negative ROA
+Evolve Bank & Trust,AR,1: $1-10B Community/Regional,1.2,-0.13916379204051144,2.2765006631277873,0.528,13.001335762192873,2,Noncurrent loans >2x peers; Negative ROA
+BayFirst National Bank,FL,1: $1-10B Community/Regional,1.15,-4.334815791485455,1.5645107346234521,0.528,8.793368407730831,2,Noncurrent loans >2x peers; Negative ROA
+Synchrony Bank,UT,3: $100B+ Large,115.97,2.8822256320486823,2.0952666566701654,0.858,12.510004523784668,1,Noncurrent loans >2x peers
+Western Alliance Bank,AZ,2: $10-100B Regional,97.9,1.1831414416372052,2.8409682319086005,0.664,8.205001619103573,1,Noncurrent loans >2x peers
+"Flagstar Bank, National Association",NY,2: $10-100B Regional,87.41,0.10283598927041948,4.98474577883953,0.664,9.32717440055154,1,Noncurrent loans >2x peers
+"BANCO BILBAO VIZCAYA, S.A.",NY,2: $10-100B Regional,72.02,0.0,0.43035394786326736,0.664,0.0,1,Leverage ratio <5%
+"STANDARD CHARTERED BANK, PLC",NY,2: $10-100B Regional,67.74,0.0,0.6028613429526097,0.664,0.0,1,Leverage ratio <5%
+Banco Popular de Puerto Rico,PR,2: $10-100B Regional,61.91,1.328724368290568,2.2754746497902296,0.664,7.3920161188767155,1,Noncurrent loans >2x peers
+"EverBank, National Association",FL,2: $10-100B Regional,45.84,1.1356798644649009,1.390755995827282,0.664,9.35878338370871,1,Noncurrent loans >2x peers
+MidFirst Bank,OK,2: $10-100B Regional,43.83,1.5510065028141073,18.127692076585983,0.664,9.057041160641434,1,Noncurrent loans >2x peers
+Barclays Bank Delaware,DE,2: $10-100B Regional,42.49,1.8615473574393464,1.5253343875601237,0.664,10.848149364357086,1,Noncurrent loans >2x peers
+Deutsche Bank Trust Company Americas,NY,2: $10-100B Regional,42.45,0.31208247870466443,1.4347937483986677,0.664,24.96679601031277,1,Noncurrent loans >2x peers
+"BankUnited, National Association",FL,2: $10-100B Regional,34.57,0.8961119065759295,1.826346832690639,0.664,9.477940142407832,1,Noncurrent loans >2x peers
+"TD Bank USA, National Association",DE,2: $10-100B Regional,31.08,0.6019162931186148,2.094025358725553,0.664,11.969037617113846,1,Noncurrent loans >2x peers
+State Bank of India,NY,2: $10-100B Regional,23.46,0.0,0.0,0.664,0.0,1,Leverage ratio <5%
+FirstBank,TN,2: $10-100B Regional,17.06,1.462785165947049,1.3762564262082932,0.664,11.007002893374514,1,Noncurrent loans >2x peers
+Live Oak Banking Company,NC,2: $10-100B Regional,16.89,0.8914203924165323,4.0603891043401825,0.664,8.020055988239209,1,Noncurrent loans >2x peers
+First United Bank and Trust Company,OK,2: $10-100B Regional,16.54,0.8840003612985327,1.7132829191106818,0.664,9.973153226659415,1,Noncurrent loans >2x peers
+Bank of Baroda,NY,2: $10-100B Regional,15.27,0.0,0.0,0.664,0.0,1,Leverage ratio <5%
+"Sunflower Bank, National Association",TX,2: $10-100B Regional,15.22,0.6896112109798122,1.7618005693714374,0.664,11.22501990459543,1,Noncurrent loans >2x peers
+Israel Discount Bank of New York,NY,2: $10-100B Regional,14.54,0.7482094989685755,1.3431997252089818,0.664,11.225677658235453,1,Noncurrent loans >2x peers
+Comenity Capital Bank,UT,2: $10-100B Regional,14.45,1.650565736775177,3.4502931288286227,0.664,12.541212777923333,1,Noncurrent loans >2x peers
+NexBank,TX,2: $10-100B Regional,13.97,0.7294760806077722,1.3946483502358582,0.664,8.566683283802433,1,Noncurrent loans >2x peers
+Oriental Bank,PR,2: $10-100B Regional,12.04,1.8059072152829445,1.5534920617093555,0.664,10.845685583605805,1,Noncurrent loans >2x peers
+Burke & Herbert Bank & Trust Company,VA,2: $10-100B Regional,11.0,1.235688084781371,1.3390096363307862,0.664,11.219871367315584,1,Noncurrent loans >2x peers
+Amarillo National Bank,TX,2: $10-100B Regional,10.45,1.8786123371482395,2.250187342845508,0.664,10.876853495551805,1,Noncurrent loans >2x peers
+"Amerant Bank, National Association",FL,2: $10-100B Regional,10.19,0.9661610585307676,2.1132842624774772,0.664,9.84474571729547,1,Noncurrent loans >2x peers
+Byline Bank,IL,1: $1-10B Community/Regional,9.87,1.7252884246503102,1.143077234244656,0.528,13.059187987054171,1,Noncurrent loans >2x peers
+International Bank of Commerce,TX,1: $1-10B Community/Regional,9.8,2.8452471645358224,2.283603851479501,0.528,18.913707987276826,1,Noncurrent loans >2x peers
+Amalgamated Bank,NY,1: $1-10B Community/Regional,9.73,1.413893074424673,2.0194040892159,0.528,9.835171165655522,1,Noncurrent loans >2x peers
+"The Bancorp Bank, National Association",SD,1: $1-10B Community/Regional,9.42,2.9676768143440477,1.111497849482663,0.528,9.029174408869858,1,Noncurrent loans >2x peers
+EagleBank,MD,1: $1-10B Community/Regional,9.42,0.70664562159433,2.732629778703849,0.528,12.375541933323541,1,Noncurrent loans >2x peers
+Bank of India,NY,1: $1-10B Community/Regional,9.27,0.0,0.0,0.528,0.0,1,Leverage ratio <5%
+Merrick Bank,UT,1: $1-10B Community/Regional,9.26,3.3050431610968842,3.7969333666967273,0.528,16.988403992123466,1,Noncurrent loans >2x peers
+Woodforest National Bank,TX,1: $1-10B Community/Regional,9.12,2.0933425106385375,1.2190339301683024,0.528,9.53857549502356,1,Noncurrent loans >2x peers
+Cross River Bank,NJ,1: $1-10B Community/Regional,9.01,0.2983139013871162,1.9039390566735523,0.528,11.650908237067211,1,Noncurrent loans >2x peers
+b1BANK,LA,1: $1-10B Community/Regional,8.94,1.2444528683568692,1.2396733823998056,0.528,11.37434234446885,1,Noncurrent loans >2x peers
+"Erebor Bank, N.A.",OH,1: $1-10B Community/Regional,8.67,-0.7149354655360155,0.0,0.528,43.68863961167494,1,Negative ROA
+Wells Fargo National Bank West,NV,1: $1-10B Community/Regional,8.64,0.42677048354446456,1.0593907384653278,0.528,19.76716127159004,1,Noncurrent loans >2x peers
+"Mizrahi Tefahot Bank, Ltd.",CA,1: $1-10B Community/Regional,8.62,0.0,0.48802932597512594,0.528,0.0,1,Leverage ratio <5%
+Poppy Bank,CA,1: $1-10B Community/Regional,8.33,1.3033857029370746,1.6323052515726744,0.528,10.032874903228155,1,Noncurrent loans >2x peers
+Preferred Bank,CA,1: $1-10B Community/Regional,7.82,1.690329467702234,2.6480241139678893,0.528,10.781093046807866,1,Noncurrent loans >2x peers
+"TBK BANK, SSB",TX,1: $1-10B Community/Regional,7.68,0.7052253792169146,2.6438828458592822,0.528,9.482271820531233,1,Noncurrent loans >2x peers
+Northpointe Bank,MI,1: $1-10B Community/Regional,7.67,1.1655046225103263,1.3307806321983113,0.528,9.526049542616631,1,Noncurrent loans >2x peers
+Comenity Bank,DE,1: $1-10B Community/Regional,7.62,4.660560540924817,3.5083766487815784,0.528,13.610531684962421,1,Noncurrent loans >2x peers
+Equity Bank,KS,1: $1-10B Community/Regional,7.58,1.4259819494882036,1.3139703710475654,0.528,10.909096405258843,1,Noncurrent loans >2x peers
+Ridgewood Savings Bank,NY,1: $1-10B Community/Regional,7.57,0.6381034260832226,1.8698772343722276,0.528,13.513493450565539,1,Noncurrent loans >2x peers
+"Pathward, National Association",SD,1: $1-10B Community/Regional,7.25,2.6022210608049154,5.608135534869042,0.528,10.091488664235008,1,Noncurrent loans >2x peers
+Cambridge Savings Bank,MA,1: $1-10B Community/Regional,7.09,0.37598261249435444,1.6225599754218025,0.528,10.24033792997129,1,Noncurrent loans >2x peers
+First National Bank of America,MI,1: $1-10B Community/Regional,6.99,2.708057680072954,1.8921013730455325,0.528,7.66971477987925,1,Noncurrent loans >2x peers
+Midland States Bank,IL,1: $1-10B Community/Regional,6.81,1.2460354251284418,1.368892347077768,0.528,9.927961241767136,1,Noncurrent loans >2x peers
+TruNorth Bank,MA,1: $1-10B Community/Regional,6.8,0.8998796648107399,1.5267260374235732,0.528,11.294968676280478,1,Noncurrent loans >2x peers
+"Shore United Bank, National Association",MD,1: $1-10B Community/Regional,6.45,1.2402303057324764,1.388787494201862,0.528,9.985945742405464,1,Noncurrent loans >2x peers
+CFG Bank,MD,1: $1-10B Community/Regional,6.3,1.6083026528163342,2.8354668090318604,0.528,10.836705322520178,1,Noncurrent loans >2x peers
+First International Bank & Trust,ND,1: $1-10B Community/Regional,6.19,1.356740534102141,1.6440019445704528,0.528,9.276124567474048,1,Noncurrent loans >2x peers
+First Internet Bank of Indiana,IN,1: $1-10B Community/Regional,5.86,0.37451064837892667,1.6173019711765477,0.528,7.514251915189199,1,Noncurrent loans >2x peers
+Celtic Bank,UT,1: $1-10B Community/Regional,5.81,4.3258337209395235,3.690783604766924,0.528,18.251541832751936,1,Noncurrent loans >2x peers
+"MashreqBank, PSC",NY,1: $1-10B Community/Regional,5.76,0.0,0.0,0.528,0.0,1,Leverage ratio <5%
+Independent Bank,MI,1: $1-10B Community/Regional,5.74,1.3276272101113298,1.1024359170630333,0.528,9.462873286249605,1,Noncurrent loans >2x peers
+Emigrant Bank,FL,1: $1-10B Community/Regional,5.7,1.4116545966485639,4.211469879567627,0.528,21.22346780580616,1,Noncurrent loans >2x peers
+CTBC Bank Corp. (USA),CA,1: $1-10B Community/Regional,5.52,0.9290734230433824,1.4788137823204464,0.528,14.41007059384892,1,Noncurrent loans >2x peers
+Green Dot Bank DBA Bonneville Bank,UT,1: $1-10B Community/Regional,5.51,1.5690518648000127,2.095596891923711,0.528,8.94046187620455,1,Noncurrent loans >2x peers
+InterBank,OK,1: $1-10B Community/Regional,5.29,3.2559601141473298,2.0296781250571034,0.528,11.911586687661414,1,Noncurrent loans >2x peers
+"Barrington Bank & Trust Company, National Association",IL,1: $1-10B Community/Regional,5.08,1.322322728573568,4.984868098693831,0.528,9.47065599711804,1,Noncurrent loans >2x peers
+Community West Bank,CA,1: $1-10B Community/Regional,5.0,0.8330517788253347,1.0742116235911725,0.528,10.811601748847458,1,Noncurrent loans >2x peers
+Dacotah Bank,SD,1: $1-10B Community/Regional,4.94,1.1587946288612017,1.0939909710688958,0.528,10.185251136315621,1,Noncurrent loans >2x peers
+First National Bank Texas,TX,1: $1-10B Community/Regional,4.69,1.190159248826372,1.3843181448089472,0.528,9.110007134740904,1,Noncurrent loans >2x peers
+International Bank of Commerce,TX,1: $1-10B Community/Regional,4.57,1.8111440702185881,11.751018070002326,0.528,14.70978476945998,1,Noncurrent loans >2x peers
+State Bank of India,IL,1: $1-10B Community/Regional,4.56,0.0,0.0,0.528,0.0,1,Leverage ratio <5%
+First Federal Bank,FL,1: $1-10B Community/Regional,4.51,1.1595884983363651,2.9477192039902134,0.528,10.149807379182677,1,Noncurrent loans >2x peers
+First State Community Bank,MO,1: $1-10B Community/Regional,4.5,1.7811332257163095,1.4276184775195395,0.528,12.089591712894096,1,Noncurrent loans >2x peers
+ChoiceOne Bank,MI,1: $1-10B Community/Regional,4.46,1.2781533944400383,1.184460375896144,0.528,9.289680008002064,1,Noncurrent loans >2x peers
+First Business Bank,WI,1: $1-10B Community/Regional,4.44,1.4788655628015819,1.0953188728014687,0.528,10.399971029960078,1,Noncurrent loans >2x peers
+HomeTrust Bank,NC,1: $1-10B Community/Regional,4.42,1.5564240884098934,1.8060686136091506,0.528,12.193090136623427,1,Noncurrent loans >2x peers
+Woori America Bank,NY,1: $1-10B Community/Regional,4.35,0.8786397294733824,1.2302338921273943,0.528,12.898515590426673,1,Noncurrent loans >2x peers
+Primis Bank,VA,1: $1-10B Community/Regional,4.28,1.0116318134749513,1.7706673921641898,0.528,9.621957825592574,1,Noncurrent loans >2x peers
+The Bank of Missouri,MO,1: $1-10B Community/Regional,4.25,0.997735449466929,1.5673592245898902,0.528,9.279897076077964,1,Noncurrent loans >2x peers
+"NATIONAL COOPERATIVE BANK, N.A.",OH,1: $1-10B Community/Regional,4.25,1.3571238108784007,2.659418834207016,0.528,11.426595243770281,1,Noncurrent loans >2x peers
+Gulf Coast Bank and Trust Company,LA,1: $1-10B Community/Regional,3.89,1.1809928287214777,1.4547556944007547,0.528,9.106320954964866,1,Noncurrent loans >2x peers
+"Capital Bank, National Association",MD,1: $1-10B Community/Regional,3.76,1.2266852807104545,1.9869636886337403,0.528,9.147231829275915,1,Noncurrent loans >2x peers
+SouthEast Bank,TN,1: $1-10B Community/Regional,3.67,0.8118045864641276,2.9252602545535846,0.528,8.605083236281427,1,Noncurrent loans >2x peers
+"Home Bank, National Association",LA,1: $1-10B Community/Regional,3.6,1.324390899206019,1.519218284228707,0.528,12.331901592315306,1,Noncurrent loans >2x peers
+Banco do Brasil Americas,FL,1: $1-10B Community/Regional,3.6,1.521676395939179,1.1221104470508714,0.528,10.916615973007655,1,Noncurrent loans >2x peers
+First Farmers Bank & Trust Co.,IN,1: $1-10B Community/Regional,3.58,1.6871910080382542,1.4156345189831039,0.528,10.285596624468786,1,Noncurrent loans >2x peers
+Parkway Bank and Trust Company,IL,1: $1-10B Community/Regional,3.57,0.9051262252334448,1.249896615514757,0.528,10.617890045315063,1,Noncurrent loans >2x peers
+Northrim Bank,AK,1: $1-10B Community/Regional,3.56,1.9009065447585964,1.5818114599226953,0.528,10.171527125687772,1,Noncurrent loans >2x peers
+"MVB Bank, Inc",WV,1: $1-10B Community/Regional,3.45,1.0616379364786173,1.856329029291057,0.528,9.676692818727343,1,Noncurrent loans >2x peers
+SMBC MANUBANK,CA,1: $1-10B Community/Regional,3.44,-3.4909591937629054,0.39112471190013726,0.528,12.561097888844817,1,Negative ROA
+Nelnet Bank,UT,1: $1-10B Community/Regional,3.42,1.10709777890589,2.3622669196622126,0.528,15.500322799187025,1,Noncurrent loans >2x peers
+First Citizens Community Bank,PA,1: $1-10B Community/Regional,3.41,1.4498517897896899,1.7797514154020846,0.528,9.301122671630452,1,Noncurrent loans >2x peers
+Northern Bank & Trust Company,MA,1: $1-10B Community/Regional,3.32,2.091627550313905,2.6462673265834726,0.528,14.956504985835936,1,Noncurrent loans >2x peers
+"NEXTIER BANK, NATIONAL ASSOCIATION",PA,1: $1-10B Community/Regional,3.3,1.3153063777629037,1.5683937505338679,0.528,9.027879906281289,1,Noncurrent loans >2x peers
+"Academy Bank, National Association",MO,1: $1-10B Community/Regional,3.27,1.0171750571656004,1.3173832114409791,0.528,14.691244194020022,1,Noncurrent loans >2x peers
+Stearns Bank National Association,MN,1: $1-10B Community/Regional,3.26,2.0168291512995253,4.161717743290941,0.528,15.717474088462835,1,Noncurrent loans >2x peers
+Centreville Bank,RI,1: $1-10B Community/Regional,3.22,1.0683251971195362,1.8733538928889792,0.528,13.127609479858155,1,Noncurrent loans >2x peers
+Lone Star National Bank,TX,1: $1-10B Community/Regional,3.21,1.5154625649440594,1.2959663951733196,0.528,12.949788814336804,1,Noncurrent loans >2x peers
+Uplift Bank,AR,1: $1-10B Community/Regional,3.21,1.0484246266527721,1.542893775291368,0.528,11.72249977433901,1,Noncurrent loans >2x peers
+Bank of Guam,GU,1: $1-10B Community/Regional,3.21,0.49925633611190756,2.363543028216709,0.528,8.488568374212639,1,Noncurrent loans >2x peers
+First Guaranty Bank,LA,1: $1-10B Community/Regional,3.15,0.7183095456121666,2.7820911382316944,0.528,8.293534383863689,1,Noncurrent loans >2x peers
+Citizens & Northern Bank,PA,1: $1-10B Community/Regional,3.14,1.3487313291550915,1.5497425518183254,0.528,10.33991513312267,1,Noncurrent loans >2x peers
+Farmers Bank & Trust Company,AR,1: $1-10B Community/Regional,3.12,1.4661614147605153,1.554060004395022,0.528,10.107177037086647,1,Noncurrent loans >2x peers
+Lead Bank,MO,1: $1-10B Community/Regional,3.08,1.6191652371921554,2.7174768782815364,0.528,7.429138044221611,1,Noncurrent loans >2x peers
+Guaranty Bank and Trust Company,MS,1: $1-10B Community/Regional,3.07,1.1499017483026277,2.275394451014021,0.528,10.53327785243506,1,Noncurrent loans >2x peers
+TIB National Association,TX,1: $1-10B Community/Regional,3.02,1.7405534066326018,1.2652740018461057,0.528,14.398342905638263,1,Noncurrent loans >2x peers
+BayCoast Bank,MA,1: $1-10B Community/Regional,2.95,0.5903704053272516,1.1153927543685447,0.528,8.210966503867297,1,Noncurrent loans >2x peers
+National Exchange Bank and Trust,WI,1: $1-10B Community/Regional,2.94,1.726230598610801,1.72073612310518,0.528,20.376634842252976,1,Noncurrent loans >2x peers
+West Texas National Bank,TX,1: $1-10B Community/Regional,2.91,1.8108785975012438,1.2060653588049264,0.528,10.281243162308463,1,Noncurrent loans >2x peers
+American Momentum Bank,TX,1: $1-10B Community/Regional,2.85,1.3120663334818894,3.4656226314158136,0.528,19.561559547469862,1,Noncurrent loans >2x peers
+Ion Bank,CT,1: $1-10B Community/Regional,2.84,0.9629611219477509,1.3491555155762411,0.528,11.779299790797786,1,Noncurrent loans >2x peers
+Bank of New Hampshire,NH,1: $1-10B Community/Regional,2.83,0.9534212503323718,3.4270211168844185,0.528,12.182604036031043,1,Noncurrent loans >2x peers
+"Newtek Bank, National Association",FL,1: $1-10B Community/Regional,2.82,4.1494567103111075,11.268831012480437,0.528,8.363389861200112,1,Noncurrent loans >2x peers
+Open Bank,CA,1: $1-10B Community/Regional,2.81,1.1969620826927478,2.454153005964719,0.528,10.007982285671709,1,Noncurrent loans >2x peers
+"Industrial and Commercial Bank of China USA, National Association",NY,1: $1-10B Community/Regional,2.79,0.6047503447024816,4.2524064928771725,0.528,17.60718499099666,1,Noncurrent loans >2x peers
+CalPrivate Bank,CA,1: $1-10B Community/Regional,2.75,1.9698955878812299,1.315687180167285,0.528,11.466057480206656,1,Noncurrent loans >2x peers
+Home Federal Bank of Tennessee,TN,1: $1-10B Community/Regional,2.74,0.35098236593628046,3.6590774832705475,0.528,17.182324410658538,1,Noncurrent loans >2x peers
+Cornerstone Bank,NE,1: $1-10B Community/Regional,2.72,1.2062179694684094,1.8037868872818288,0.528,9.844250945315158,1,Noncurrent loans >2x peers
+"INB, National Association",IL,1: $1-10B Community/Regional,2.72,1.2394536494268968,1.254246558320759,0.528,9.213059807279505,1,Noncurrent loans >2x peers
+"Sunrise Banks, National Association",SD,1: $1-10B Community/Regional,2.69,0.27079344585338694,1.178728264841854,0.528,10.033167377971628,1,Noncurrent loans >2x peers
+"Credit One Bank, National Association",NV,1: $1-10B Community/Regional,2.67,24.91112422955863,3.504723733974159,0.528,26.5656148855333,1,Noncurrent loans >2x peers
+Interaudi Bank,NY,1: $1-10B Community/Regional,2.67,1.2652179761651137,2.2615165561193766,0.528,10.344982592249655,1,Noncurrent loans >2x peers
+Fidelity Bank & Trust,IA,1: $1-10B Community/Regional,2.61,1.3134111654243428,1.3843707431502275,0.528,9.02791547899368,1,Noncurrent loans >2x peers
+First Bank Midwest,IN,1: $1-10B Community/Regional,2.59,0.5078533687267364,1.5861562854085747,0.528,9.991475141512652,1,Noncurrent loans >2x peers
+Republic Bank of Chicago,IL,1: $1-10B Community/Regional,2.59,1.2964747914345305,1.640780998884304,0.528,13.048553732659043,1,Noncurrent loans >2x peers
+KS StateBank,KS,1: $1-10B Community/Regional,2.58,2.076448142966844,2.771795518435467,0.528,13.321408854349137,1,Noncurrent loans >2x peers
+Meridian Bank,PA,1: $1-10B Community/Regional,2.57,0.8321578402097357,3.547267992602252,0.528,9.93439918293593,1,Noncurrent loans >2x peers
+"Wells Fargo Bank South Central, National Association",TX,1: $1-10B Community/Regional,2.54,1.6261261855927271,1.2059764437415599,0.528,30.875931589771344,1,Noncurrent loans >2x peers
+Bank Five Nine,WI,1: $1-10B Community/Regional,2.52,1.192277543315319,3.286609393417134,0.528,10.204380316466208,1,Noncurrent loans >2x peers
+State Bank of Texas,TX,1: $1-10B Community/Regional,2.49,4.016234544655066,1.4061443348676805,0.528,17.542603281331743,1,Noncurrent loans >2x peers
+Somerset Trust Company,PA,1: $1-10B Community/Regional,2.47,1.1401244960226653,1.5078371049527586,0.528,9.334639722066463,1,Noncurrent loans >2x peers
+Hanover Community Bank,NY,1: $1-10B Community/Regional,2.44,0.6680579775385644,1.393884396855763,0.528,9.427850314121825,1,Noncurrent loans >2x peers
+"Pibank, National Association",FL,1: $1-10B Community/Regional,2.42,-0.27867725338022736,0.03803030254506791,0.528,9.152364084864413,1,Negative ROA
+Regent Bank,OK,1: $1-10B Community/Regional,2.4,0.9624309017294237,1.9017636112540388,0.528,9.781394782135944,1,Noncurrent loans >2x peers
+First Bank of the Lake,MO,1: $1-10B Community/Regional,2.39,0.6721674195503476,4.0494875604182,0.528,7.172205461295215,1,Noncurrent loans >2x peers
+First Western Bank & Trust,ND,1: $1-10B Community/Regional,2.39,1.1026633188783266,2.686059035908746,0.528,9.791784311950892,1,Noncurrent loans >2x peers
+Farmers and Merchants Trust Company of Chambersburg,PA,1: $1-10B Community/Regional,2.37,1.3624158519448388,1.1097481940665308,0.528,8.981472923581062,1,Noncurrent loans >2x peers
+QNB Bank,PA,1: $1-10B Community/Regional,2.33,-0.3205786853637903,0.6594570988965603,0.528,10.492804894544621,1,Negative ROA
+Monet Bank,TX,1: $1-10B Community/Regional,2.32,6.233112150582852,22.60173369145903,0.528,46.179407094445466,1,Noncurrent loans >2x peers
+"Golden Bank, National Association",TX,1: $1-10B Community/Regional,2.31,1.6145824433630946,1.7801648719935237,0.528,13.992120101069977,1,Noncurrent loans >2x peers
+Allied Irish Banks,NY,1: $1-10B Community/Regional,2.3,0.0,0.0,0.528,0.0,1,Leverage ratio <5%
+First Bank Chicago,IL,1: $1-10B Community/Regional,2.3,-0.07496910603418694,0.9905645866568227,0.528,8.721878982846787,1,Negative ROA
+Country Bank for Savings,MA,1: $1-10B Community/Regional,2.29,0.7907271521048611,1.207313154645789,0.528,14.958834156030479,1,Noncurrent loans >2x peers
+Plumas Bank,CA,1: $1-10B Community/Regional,2.27,1.886852418736902,1.409072508981345,0.528,11.88232231418769,1,Noncurrent loans >2x peers
+Citizens National Bank of Texas,TX,1: $1-10B Community/Regional,2.25,2.243041610088753,1.9798057085081093,0.528,11.60550206499539,1,Noncurrent loans >2x peers
+MainStreet Bank,VA,1: $1-10B Community/Regional,2.23,0.8610895521214088,4.715197383156685,0.528,12.661620883552748,1,Noncurrent loans >2x peers
+Maspeth Federal Savings and Loan Association,NY,1: $1-10B Community/Regional,2.22,1.0553437107228825,1.3689948808820633,0.528,35.25272589912575,1,Noncurrent loans >2x peers
+"CFBank, National Association",OH,1: $1-10B Community/Regional,2.21,1.227811634118027,1.094598307639282,0.528,11.989967534798991,1,Noncurrent loans >2x peers
+"Peoples National Bank , N.A.",IL,1: $1-10B Community/Regional,2.16,0.6825782272549253,1.1872092992508878,0.528,8.641084691478246,1,Noncurrent loans >2x peers
+First Fed Bank,WA,1: $1-10B Community/Regional,2.12,0.1345430688868409,1.2481987783372865,0.528,9.620081069513331,1,Noncurrent loans >2x peers
+Bank of Springfield,IL,1: $1-10B Community/Regional,2.05,1.2274911346138153,1.5481489191751654,0.528,9.18396045721347,1,Noncurrent loans >2x peers
+First Financial Bank,AR,1: $1-10B Community/Regional,2.04,2.2424201326100057,3.231953146907797,0.528,10.993459765320408,1,Noncurrent loans >2x peers
+Starion Bank,ND,1: $1-10B Community/Regional,2.03,1.1662901621101416,1.4047662321724557,0.528,9.823490246293458,1,Noncurrent loans >2x peers
+Beneficial State Bank,CA,1: $1-10B Community/Regional,2.01,0.2437043333946614,1.7687243673840847,0.528,11.012037449843959,1,Noncurrent loans >2x peers
+Peoples Bank,IN,1: $1-10B Community/Regional,2.01,0.37832034720232177,1.1181541531487549,0.528,9.286201238199038,1,Noncurrent loans >2x peers
+Gateway First Bank,OK,1: $1-10B Community/Regional,2.0,1.0218364718942174,5.330399690390777,0.528,14.343676810791269,1,Noncurrent loans >2x peers
+Security State Bank & Trust,TX,1: $1-10B Community/Regional,1.97,2.076762215568638,2.2327228944430546,0.528,12.66404936061598,1,Noncurrent loans >2x peers
+Tri City National Bank,WI,1: $1-10B Community/Regional,1.96,0.7552076101511792,1.445175704406451,0.528,11.177070404095039,1,Noncurrent loans >2x peers
+Great Plains National Bank,OK,1: $1-10B Community/Regional,1.94,1.8125410324706523,1.1885761496141352,0.528,9.378683253634492,1,Noncurrent loans >2x peers
+Commonwealth Business Bank,CA,1: $1-10B Community/Regional,1.92,1.087214696028082,2.1201914710637086,0.528,14.075980390909548,1,Noncurrent loans >2x peers
+"BankWest, Inc.",SD,1: $1-10B Community/Regional,1.9,0.9262727634569043,1.6611873143890108,0.528,9.341033954532099,1,Noncurrent loans >2x peers
+North Easton Savings Bank,MA,1: $1-10B Community/Regional,1.88,0.8115414980029424,1.8353526023310525,0.528,11.220631634442393,1,Noncurrent loans >2x peers
+Legacy Bank & Trust Company,MO,1: $1-10B Community/Regional,1.86,1.0689735517369203,2.4054660051905863,0.528,11.98754161298789,1,Noncurrent loans >2x peers
+Cornerstone Bank,ND,1: $1-10B Community/Regional,1.86,0.8081106889749297,2.07205049842813,0.528,9.286905013930836,1,Noncurrent loans >2x peers
+Independent Bank,TN,1: $1-10B Community/Regional,1.83,1.3607280886450877,1.6310896448373178,0.528,10.474638876284466,1,Noncurrent loans >2x peers
+North Dallas Bank & Trust Co.,TX,1: $1-10B Community/Regional,1.82,0.5147491937977497,1.5379690101165322,0.528,10.437943059216451,1,Noncurrent loans >2x peers
+Wellworth Bank,TN,1: $1-10B Community/Regional,1.81,1.3034222982855415,1.4249467732284413,0.528,9.987245786321216,1,Noncurrent loans >2x peers
+Bank of New England,NH,1: $1-10B Community/Regional,1.8,2.0711560229599004,1.6782858101877605,0.528,16.902620990686888,1,Noncurrent loans >2x peers
+CCFBank National Association,WI,1: $1-10B Community/Regional,1.79,0.9419334327818687,2.237785674575691,0.528,11.348488150731239,1,Noncurrent loans >2x peers
+Ives Bank,CT,1: $1-10B Community/Regional,1.77,1.096260501490684,2.1712482892040956,0.528,13.829395446170226,1,Noncurrent loans >2x peers
+First State Bank of Uvalde,TX,1: $1-10B Community/Regional,1.74,1.2020997930993012,1.2279079707166063,0.528,15.951532830028587,1,Noncurrent loans >2x peers
+Old Dominion National Bank,VA,1: $1-10B Community/Regional,1.74,0.7118670973483578,1.172576018277533,0.528,11.550409290852695,1,Noncurrent loans >2x peers
+US Metro Bank,CA,1: $1-10B Community/Regional,1.73,0.9661133857757773,1.4472959468986115,0.528,9.973533951488617,1,Noncurrent loans >2x peers
+First Keystone Community Bank,PA,1: $1-10B Community/Regional,1.72,0.8845263632610363,2.0133027238058547,0.528,9.889040436312312,1,Noncurrent loans >2x peers
+FFB Bank,CA,1: $1-10B Community/Regional,1.7,1.209211343689412,2.723963637151515,0.528,11.550218963186145,1,Noncurrent loans >2x peers
+Foresight Bank,IL,1: $1-10B Community/Regional,1.7,1.024459020175543,1.6967572621698654,0.528,11.115639344933191,1,Noncurrent loans >2x peers
+Quill Bank,UT,1: $1-10B Community/Regional,1.7,5.305134732138339,1.4685237565833202,0.528,13.253709187409898,1,Noncurrent loans >2x peers
+Main Street Bank,MA,1: $1-10B Community/Regional,1.64,0.3975212064390702,2.3437363238947317,0.528,12.000818439804641,1,Noncurrent loans >2x peers
+The Ohio Valley Bank Company,OH,1: $1-10B Community/Regional,1.64,0.867540449061621,1.0965477133521573,0.528,9.95578203616376,1,Noncurrent loans >2x peers
+Union Bank,VT,1: $1-10B Community/Regional,1.64,0.8654077515997197,1.2049735343405301,0.528,8.008799077687037,1,Noncurrent loans >2x peers
+PrimeSouth Bank,GA,1: $1-10B Community/Regional,1.62,1.9753449240723073,1.3286011108809963,0.528,12.323811061768268,1,Noncurrent loans >2x peers
+Bluestone Bank,MA,1: $1-10B Community/Regional,1.6,0.20881854890625176,1.2590026692223115,0.528,10.04091006961889,1,Noncurrent loans >2x peers
+Landmark National Bank,KS,1: $1-10B Community/Regional,1.59,1.3467164941706042,1.1539275981864872,0.528,10.432818594791806,1,Noncurrent loans >2x peers
+Dieterich Bank,IL,1: $1-10B Community/Regional,1.59,0.7573480453507414,1.859410093834353,0.528,8.427183549069708,1,Noncurrent loans >2x peers
+Troy Bank & Trust Company,AL,1: $1-10B Community/Regional,1.58,1.4064523789981607,1.2568282831139328,0.528,12.961929203429307,1,Noncurrent loans >2x peers
+Newburyport Five Cents Savings Bank,MA,1: $1-10B Community/Regional,1.58,0.33092270953750136,1.488837144554585,0.528,9.76471758540069,1,Noncurrent loans >2x peers
+Exchange Bank,NE,1: $1-10B Community/Regional,1.57,2.0876073285636174,3.0738163647026826,0.528,11.779388885431576,1,Noncurrent loans >2x peers
+Solera National Bank,CO,1: $1-10B Community/Regional,1.55,0.012077044754064662,2.29017723548178,0.528,8.729152135931445,1,Noncurrent loans >2x peers
+"City First Bank, National Association",DC,1: $1-10B Community/Regional,1.55,0.3309505408807938,1.2013260357028461,0.528,12.830300836198019,1,Noncurrent loans >2x peers
+"Transportation Alliance Bank, Inc. d/b/a TAB Bank",UT,1: $1-10B Community/Regional,1.54,1.157221145982881,1.4840799815014594,0.528,11.599929828192659,1,Noncurrent loans >2x peers
+Peoples State Bank,WI,1: $1-10B Community/Regional,1.51,1.1209690993321115,1.325276216389132,0.528,10.3968620029313,1,Noncurrent loans >2x peers
+"Patriot Bank, National Association",CT,1: $1-10B Community/Regional,1.5,0.7673810660477212,2.8136458941940115,0.528,9.791550948972427,1,Noncurrent loans >2x peers
+Citizens Alliance Bank,MN,1: $1-10B Community/Regional,1.49,0.6119545703116605,1.4282106231352216,0.528,9.693283416243569,1,Noncurrent loans >2x peers
+Riverview Bank,WA,1: $1-10B Community/Regional,1.48,-0.3010273151635213,0.7742267436349932,0.528,10.87767696695591,1,Negative ROA
+United Bank,AL,1: $1-10B Community/Regional,1.48,1.328685397200705,1.1400816039822899,0.528,15.740795077432718,1,Noncurrent loans >2x peers
+Pathfinder Bank,NY,1: $1-10B Community/Regional,1.48,0.8893138513578145,4.155215129571653,0.528,9.581507694234839,1,Noncurrent loans >2x peers
+Apex Bank,TN,1: $1-10B Community/Regional,1.47,2.27542955673453,2.69496475520364,0.528,14.984477844645754,1,Noncurrent loans >2x peers
+GBank,NV,1: $1-10B Community/Regional,1.45,1.3321683680090968,3.7937658829125485,0.528,13.370897411088755,1,Noncurrent loans >2x peers
+Central Bank Illinois,IL,1: $1-10B Community/Regional,1.45,1.0838088827636305,2.5359364726114006,0.528,10.90092335000256,1,Noncurrent loans >2x peers
+Northwest Bank,ID,1: $1-10B Community/Regional,1.43,1.536009216835147,3.1843508578112085,0.528,16.6681825824038,1,Noncurrent loans >2x peers
+Wallis Bank,TX,1: $1-10B Community/Regional,1.42,1.9663024637758837,1.5961997608005467,0.528,10.040241595109881,1,Noncurrent loans >2x peers
+SULLIVAN BANK,MO,1: $1-10B Community/Regional,1.41,1.252359073493051,1.566997568565388,0.528,8.852142646600164,1,Noncurrent loans >2x peers
+First State Bank,MI,1: $1-10B Community/Regional,1.41,1.2683299015033793,1.4236270514644342,0.528,9.92895540631855,1,Noncurrent loans >2x peers
+Blue Sky Bank,OK,1: $1-10B Community/Regional,1.39,1.1021191257912164,3.6264963812931477,0.528,9.077778309192784,1,Noncurrent loans >2x peers
+1st Financial Bank USA,SD,1: $1-10B Community/Regional,1.39,0.9526358324908404,1.4129798251822858,0.528,16.544880963366246,1,Noncurrent loans >2x peers
+State Bank of India (California),CA,1: $1-10B Community/Regional,1.39,0.9200366513662217,1.115506523501806,0.528,14.049834497845644,1,Noncurrent loans >2x peers
+"Armed Forces Bank, National Association",KS,1: $1-10B Community/Regional,1.39,1.574422017837795,1.08295869655603,0.528,14.268975108687322,1,Noncurrent loans >2x peers
+Ulster Savings Bank,NY,1: $1-10B Community/Regional,1.38,0.5741120447014254,1.5088806012459652,0.528,9.829172086393557,1,Noncurrent loans >2x peers
+Fm Bank And Trust,AR,1: $1-10B Community/Regional,1.38,2.21759554951808,1.1913575265516068,0.528,8.386256886808411,1,Noncurrent loans >2x peers
+The Dart Bank,MI,1: $1-10B Community/Regional,1.37,0.737766467470175,1.628852796746379,0.528,8.763732991931402,1,Noncurrent loans >2x peers
+First Bank of Alabama,AL,1: $1-10B Community/Regional,1.35,1.2726146583061033,2.5484633008464015,0.528,10.1631772108701,1,Noncurrent loans >2x peers
+Sabine State Bank and Trust Company,LA,1: $1-10B Community/Regional,1.35,1.7989522536297196,1.093663040845495,0.528,8.819945097246078,1,Noncurrent loans >2x peers
+InBank,NM,1: $1-10B Community/Regional,1.35,1.1321568613825954,1.8875869470924764,0.528,11.825944264622715,1,Noncurrent loans >2x peers
+First Texas Bank,TX,1: $1-10B Community/Regional,1.35,1.8651977803894055,1.2992315284233258,0.528,11.046417412064374,1,Noncurrent loans >2x peers
+"First Bankers Trust Company, National Association",IL,1: $1-10B Community/Regional,1.35,0.7547056429704552,1.2739473705563986,0.528,9.521216654046684,1,Noncurrent loans >2x peers
+County National Bank,MI,1: $1-10B Community/Regional,1.35,0.9589767331319023,2.4290970547330244,0.528,9.29056791376328,1,Noncurrent loans >2x peers
+The Federal Savings Bank,IL,1: $1-10B Community/Regional,1.34,0.048884744919235466,2.5981215938182216,0.528,13.327637967816358,1,Noncurrent loans >2x peers
+Adams Bank & Trust,NE,1: $1-10B Community/Regional,1.31,1.2313708679089475,1.0634995311384854,0.528,14.093108967108103,1,Noncurrent loans >2x peers
+Webster Five Cents Savings Bank,MA,1: $1-10B Community/Regional,1.31,0.9112213451059914,1.345783335455804,0.528,12.68856426434205,1,Noncurrent loans >2x peers
+Plains Commerce Bank,SD,1: $1-10B Community/Regional,1.31,1.0346414018773797,1.1313486284882166,0.528,10.523284109156826,1,Noncurrent loans >2x peers
+TownBridge Bank,MS,1: $1-10B Community/Regional,1.3,1.6473178367812633,1.8665448941149607,0.528,10.71952089064886,1,Noncurrent loans >2x peers
+The Dime Bank,PA,1: $1-10B Community/Regional,1.3,1.7907639958585329,1.206342891244423,0.528,11.714040662478215,1,Noncurrent loans >2x peers
+Synergy Bank,LA,1: $1-10B Community/Regional,1.3,1.662304721791343,2.0882050241851,0.528,11.585469258678055,1,Noncurrent loans >2x peers
+Fidelity Co-operative Bank,MA,1: $1-10B Community/Regional,1.28,0.261119216743146,5.96779671067172,0.528,9.676491018370099,1,Noncurrent loans >2x peers
+Jonesboro State Bank,LA,1: $1-10B Community/Regional,1.28,4.8168614848890385,1.7089836044878575,0.528,10.002898997128181,1,Noncurrent loans >2x peers
+The Richwood Banking Company,OH,1: $1-10B Community/Regional,1.28,1.2992559651800777,1.102107840009671,0.528,10.970806701044733,1,Noncurrent loans >2x peers
+Citizens State Bank,TX,1: $1-10B Community/Regional,1.26,1.838731018415272,1.8925462772841333,0.528,13.181090838915111,1,Noncurrent loans >2x peers
+West Michigan Community Bank,MI,1: $1-10B Community/Regional,1.24,1.501360856028746,1.3687523845860359,0.528,9.4689776118001,1,Noncurrent loans >2x peers
+nbkc bank,KS,1: $1-10B Community/Regional,1.24,2.003103929533343,1.4554501087864642,0.528,17.848401955016296,1,Noncurrent loans >2x peers
+Dayspring Bank,NE,1: $1-10B Community/Regional,1.24,0.9195250813154966,1.1103154672054634,0.528,10.633534882786606,1,Noncurrent loans >2x peers
+"BTG Pactual Bank, National Association",NY,1: $1-10B Community/Regional,1.22,-0.15941955338763697,0.13453722196474358,0.528,43.53779477885084,1,Negative ROA
+PriorityOne Bank,MS,1: $1-10B Community/Regional,1.22,2.0687084001616536,1.5799598276671145,0.528,11.924547544381843,1,Noncurrent loans >2x peers
+FIDELITY BANK,LA,1: $1-10B Community/Regional,1.21,0.1898394116068056,2.1880508773357197,0.528,20.716326882566165,1,Noncurrent loans >2x peers
+First General Bank,CA,1: $1-10B Community/Regional,1.2,2.3351766103179834,1.768675975059918,0.528,25.934771550322306,1,Noncurrent loans >2x peers
+Metro Bank,AL,1: $1-10B Community/Regional,1.2,1.512426110104166,1.107969704451152,0.528,15.02583017204531,1,Noncurrent loans >2x peers
+Firstar Bank,OK,1: $1-10B Community/Regional,1.2,1.738278905979376,1.3469998004185375,0.528,9.16217560698627,1,Noncurrent loans >2x peers
+Helm Bank USA,FL,1: $1-10B Community/Regional,1.18,1.1260213203716785,1.736220776139736,0.528,11.205082957585502,1,Noncurrent loans >2x peers
+"T Bank, National Association",TX,1: $1-10B Community/Regional,1.17,1.848742696605676,2.2824729612462167,0.528,10.385569166287839,1,Noncurrent loans >2x peers
+St. Louis Bank,MO,1: $1-10B Community/Regional,1.16,0.9043510129261021,2.4168615601473933,0.528,9.194337863439722,1,Noncurrent loans >2x peers
+Pointbank,TX,1: $1-10B Community/Regional,1.16,1.0379080505913676,1.6637969486664204,0.528,8.946678069566046,1,Noncurrent loans >2x peers
+Jackson County Bank,IN,1: $1-10B Community/Regional,1.15,0.8343648667249762,1.4946409964849778,0.528,8.305969852268156,1,Noncurrent loans >2x peers
+MutualOne Bank,MA,1: $1-10B Community/Regional,1.14,0.686605357955376,6.193126712567973,0.528,22.87611403862464,1,Noncurrent loans >2x peers
+Bank Forward,ND,1: $1-10B Community/Regional,1.14,1.7890205500328469,1.0979771763911081,0.528,10.856193013156123,1,Noncurrent loans >2x peers
+First Arkansas Bank and Trust,AR,1: $1-10B Community/Regional,1.13,1.474292759260862,4.1987928083676165,0.528,10.968663785432602,1,Noncurrent loans >2x peers
+The Evangeline Bank and Trust Company,LA,1: $1-10B Community/Regional,1.12,1.6593950385972853,1.1134326159207306,0.528,14.839974027079577,1,Noncurrent loans >2x peers
+Bank of Labor,KS,1: $1-10B Community/Regional,1.11,0.932858689232162,3.5036646689741433,0.528,7.9854903996967295,1,Noncurrent loans >2x peers
+TrailWest Bank,MT,1: $1-10B Community/Regional,1.1,1.7689662176495788,1.6252691101721413,0.528,8.698497165544648,1,Noncurrent loans >2x peers
+The First National Bank of McGregor,TX,1: $1-10B Community/Regional,1.1,1.0714328679691953,3.67987478375484,0.528,10.620682884006746,1,Noncurrent loans >2x peers
+Bank of Washington,MO,1: $1-10B Community/Regional,1.1,0.8960328418280117,3.590169179698436,0.528,13.07419084125292,1,Noncurrent loans >2x peers
+MidCountry Bank,MN,1: $1-10B Community/Regional,1.09,1.053132798787195,2.0044729918805473,0.528,12.780215389458526,1,Noncurrent loans >2x peers
+First Central Savings Bank,NY,1: $1-10B Community/Regional,1.09,0.7132346642097908,1.2845497009907472,0.528,10.985787398622126,1,Noncurrent loans >2x peers
+Border Bank,ND,1: $1-10B Community/Regional,1.09,1.399330682702988,1.0758415957547447,0.528,9.275231226674093,1,Noncurrent loans >2x peers
+Amerasia Bank,NY,1: $1-10B Community/Regional,1.08,1.8249998676616284,1.6225950312152464,0.528,15.355855118541308,1,Noncurrent loans >2x peers
+UBank,TX,1: $1-10B Community/Regional,1.08,1.3878197642359573,1.7849436060292045,0.528,9.8237995499784,1,Noncurrent loans >2x peers
+"Liberty Savings Bank, F.S.B.",OH,1: $1-10B Community/Regional,1.08,0.25084472263176455,1.6406898472006135,0.528,9.646863046550893,1,Noncurrent loans >2x peers
+First Service Bank,AR,1: $1-10B Community/Regional,1.07,0.9201425568132967,1.8638620592196402,0.528,8.750933349712941,1,Noncurrent loans >2x peers
+Crescent Bank,LA,1: $1-10B Community/Regional,1.07,3.065898459962589,1.2352310662084833,0.528,12.653639415888138,1,Noncurrent loans >2x peers
+The First National Bank of Bemidji,MN,1: $1-10B Community/Regional,1.07,1.5223934729458208,2.0083680528538386,0.528,11.088567000797255,1,Noncurrent loans >2x peers
+Commerce West Bank,CA,1: $1-10B Community/Regional,1.07,1.2306579732874783,1.7464400742578767,0.528,10.557108670856351,1,Noncurrent loans >2x peers
+The Freedom Bank of Virginia,VA,1: $1-10B Community/Regional,1.06,0.4973935442194723,3.246373213208953,0.528,10.792839016954904,1,Noncurrent loans >2x peers
+"First National Bank, Ames, Iowa",IA,1: $1-10B Community/Regional,1.06,1.318654854235002,1.2500320192627885,0.528,10.299473524069446,1,Noncurrent loans >2x peers
+Generations Bank,AR,1: $1-10B Community/Regional,1.06,1.2286100837718115,1.410118663265198,0.528,11.947663228567308,1,Noncurrent loans >2x peers
+FirsTier Bank,NE,1: $1-10B Community/Regional,1.05,0.5861520445939976,4.047714031135711,0.528,11.970827193991664,1,Noncurrent loans >2x peers
+"Brooks Bank, National Association",OK,1: $1-10B Community/Regional,1.05,2.2005418646346504,1.9088793329325997,0.528,13.950242052110534,1,Noncurrent loans >2x peers
+Security Financial Bank,WI,1: $1-10B Community/Regional,1.04,1.7284479699880113,1.3076332914894142,0.528,9.753974461172861,1,Noncurrent loans >2x peers
+Pioneer Bank,NM,1: $1-10B Community/Regional,1.04,2.703502975086925,1.4558757181573525,0.528,12.854007627436298,1,Noncurrent loans >2x peers
+R Bank,TX,1: $1-10B Community/Regional,1.03,0.8598089368761519,2.748814294884501,0.528,9.171891291820291,1,Noncurrent loans >2x peers
+"Clear Fork Bank, National Association",TX,1: $1-10B Community/Regional,1.03,2.215944798521308,1.8226324092038222,0.528,10.661943331687777,1,Noncurrent loans >2x peers
+First Northern Bank and Trust Company,PA,1: $1-10B Community/Regional,1.03,1.3862752696367042,1.1227993862664372,0.528,14.912483852872002,1,Noncurrent loans >2x peers
+Ciera Bank,TX,1: $1-10B Community/Regional,1.02,1.8126767319362147,1.163754796618206,0.528,11.353809133800596,1,Noncurrent loans >2x peers
+First Southern Bank,IL,1: $1-10B Community/Regional,1.02,1.3317210528685257,2.737895475485859,0.528,11.084435126635784,1,Noncurrent loans >2x peers
+"Presidential Bank, FSB",MD,1: $1-10B Community/Regional,1.01,0.3783123878443122,1.5407562537585855,0.528,9.623091315106524,1,Noncurrent loans >2x peers

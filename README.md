@@ -15,18 +15,18 @@ Bank analysts, investors, and risk teams need to know how a bank is performing r
 <!-- RESULTS_START -->
 | Metric | Value |
 |---|---|
-| Banks covered (latest quarter) | 1,067 |
-| Unique banks across all quarters | 1,313 |
-| Quarters covered | 26 (Mar 2020 to Jun 2026) |
-| Bank-quarter records | 26,192 |
-| Banks on watchlist (latest quarter) | 280 |
+| Banks covered (latest quarter) | 1,066 |
+| Unique banks across all quarters | 1,325 |
+| Quarters covered | 27 (Mar 2020 to Sep 2026) |
+| Bank-quarter records | 27,257 |
+| Banks on watchlist (latest quarter) | 283 |
 
-### Peer medians, Jun 2026
+### Peer medians, Sep 2026
 | peer_group | banks | roa | nim | noncurrent_loans | efficiency_ratio |
 |---|---|---|---|---|---|
-| 1: $1-10B Community/Regional | 902 | 1.26 | 3.70 | 0.51 | 59.01 |
-| 2: $10-100B Regional | 133 | 1.24 | 3.57 | 0.66 | 54.95 |
-| 3: $100B+ Large | 32 | 1.18 | 3.14 | 0.85 | 54.78 |
+| 1: $1-10B Community/Regional | 903 | 1.27 | 3.75 | 0.53 | 58.63 |
+| 2: $10-100B Regional | 130 | 1.27 | 3.65 | 0.66 | 54.12 |
+| 3: $100B+ Large | 33 | 1.15 | 3.16 | 0.86 | 54.63 |
 <!-- RESULTS_END -->
 
 ![ROA vs asset quality](images/roa_vs_asset_quality.png)
